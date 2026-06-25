@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth overflow-x-hidden" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Gulab Ganj | Royal Indian Heritage Dining</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;800&amp;family=Poppins:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "error-container": "#ffdad6",
+                "tertiary": "#35322d",
+                "error": "#ba1a1a",
+                "tertiary-fixed": "#e7e2d9",
+                "on-tertiary": "#ffffff",
+                "inverse-on-surface": "#f3f0f0",
+                "surface-bright": "#fcf9f8",
+                "on-primary": "#ffffff",
+                "secondary": "#755b00",
+                "primary-fixed-dim": "#ffb3b4",
+                "on-secondary-container": "#735a00",
+                "surface-container-highest": "#e4e2e1",
+                "on-background": "#1b1c1c",
+                "inverse-primary": "#ffb3b4",
+                "primary-container": "#8b1e2d",
+                "on-surface-variant": "#574142",
+                "on-surface": "#1b1c1c",
+                "surface": "#fcf9f8",
+                "on-secondary-fixed-variant": "#584400",
+                "on-tertiary-container": "#bdb8b0",
+                "surface-container-high": "#eae7e7",
+                "surface-container-low": "#f6f3f2",
+                "on-tertiary-fixed-variant": "#494640",
+                "secondary-container": "#fed255",
+                "on-tertiary-fixed": "#1d1b16",
+                "inverse-surface": "#303030",
+                "surface-variant": "#e4e2e1",
+                "surface-tint": "#a93441",
+                "outline-variant": "#debfbf",
+                "tertiary-container": "#4c4942",
+                "on-primary-fixed-variant": "#881c2b",
+                "secondary-fixed": "#ffe08e",
+                "surface-container": "#f0eded",
+                "outline": "#8b7171",
+                "background": "#fcf9f8",
+                "on-secondary": "#ffffff",
+                "surface-container-lowest": "#ffffff",
+                "primary-fixed": "#ffdada",
+                "primary": "#6b0119",
+                "secondary-fixed-dim": "#ecc246",
+                "on-primary-container": "#ff9da0",
+                "on-primary-fixed": "#40000b",
+                "on-secondary-fixed": "#241a00",
+                "on-error": "#ffffff",
+                "on-error-container": "#93000a",
+                "tertiary-fixed-dim": "#cbc6bd",
+                "surface-dim": "#dcd9d9"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+            },
+            "spacing": {
+                "margin-desktop": "64px",
+                "unit": "8px",
+                "container-max": "1280px",
+                "gutter": "24px",
+                "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                "headline-md": ["Cinzel"],
+                "headline-sm": ["Cinzel"],
+                "headline-lg-mobile": ["Cinzel"],
+                "body-lg": ["Poppins"],
+                "headline-lg": ["Cinzel"],
+                "display-lg": ["Cinzel"],
+                "label-lg": ["Poppins"],
+                "body-md": ["Poppins"],
+                "label-md": ["Poppins"]
+            },
+            "fontSize": {
+                "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "label-md": ["12px", {"lineHeight": "16px", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .mandala-bg {
+            background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBZ_zW-qyCg58a2zMmpvFf7qIw3jK-uuS3TuwiWU1fWmPv4t04b4aB5fSWX75PsU_77JsI0LVUD674exn1u9qCBwa5wiYkNkUJhGjtvYl84Ow-mhurt6FlvlCDIFpeh1ASad6Y0-biuTiMIk6bTsIno8P3ybythPqYb_-erh_RvyS-H6shLPxiyPcp2lBJeWZG8gIzk0q0HGCNnsP7hxaPTE_j54UpLfLYfdUORteqR1dZ0se6XXQve-usNxNZRQ8s9902AW-QT0oE');
+            background-repeat: repeat;
+            background-size: 300px;
+            opacity: 0.04;
+        }
+        .premium-hover:hover .hover-border {
+            width: 100%;
+        }
+        .fade-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .ivory-paper {
+            background-color: #fcf9f8;
+            position: relative;
+        }
+        .ivory-paper::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at center, transparent 0%, rgba(139, 30, 45, 0.02) 100%);
+            pointer-events: none;
+        }
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            20%, 60% { transform: translateX(-6px); }
+            40%, 80% { transform: translateX(6px); }
+        }
+        .shake-effect {
+            animation: shake 0.4s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen">
+<div id="main-header" class="fixed top-0 left-0 w-full z-50 transition-transform duration-500 ease-in-out">
+<!-- Top Contact Bar -->
+<div class="hidden lg:flex w-full h-12 bg-primary border-b border-outline-variant/20 items-center justify-between px-4 md:px-margin-desktop text-white text-[11px] font-body-md shadow-sm">
+    <div class="flex items-center gap-6">
+        <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-secondary-fixed text-lg" style="font-variation-settings: 'FILL' 1;">location_on</span>
+            <div>
+                <span class="font-bold text-secondary-fixed block leading-tight">NH-8 Branch</span>
+                <span class="text-white/70 block text-[9px] leading-tight">Hans Resort, 91 Milestone, NH-8, Kasola Chowk, Rewari</span>
+            </div>
+        </div>
+        <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-secondary-fixed text-lg" style="font-variation-settings: 'FILL' 1;">location_on</span>
+            <div>
+                <span class="font-bold text-secondary-fixed block leading-tight">City Branch</span>
+                <span class="text-white/70 block text-[9px] leading-tight">Circular Rd, Near Gurudwara, Railway Road, Rewari</span>
+            </div>
+        </div>
+    </div>
+    <div class="flex items-center gap-6">
+        <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-secondary-fixed text-lg" style="font-variation-settings: 'FILL' 1;">schedule</span>
+            <div>
+                <span class="font-bold text-secondary-fixed block leading-tight">08:00 AM - 11:00 PM</span>
+                <span class="text-white/70 block text-[9px] leading-tight">Open Every Day</span>
+            </div>
+        </div>
+        <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-secondary-fixed text-lg" style="font-variation-settings: 'FILL' 1;">call</span>
+            <div>
+                <span class="font-bold text-secondary-fixed block leading-tight">+91 94666 88508</span>
+                <span class="text-white/70 block text-[9px] leading-tight">Call for Reservation</span>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Top Navigation Bar -->
+<nav class="relative w-full px-4 md:px-margin-desktop py-2 lg:py-3 transition-all duration-300">
+<div class="max-w-container-max mx-auto relative flex items-center justify-between">
+    <!-- Curved Ivory Band -->
+    <div class="w-full bg-[#fdfbf7] text-[#6b0119] rounded-[40px] border-2 border-[#c9a227] px-6 md:px-10 py-3 shadow-[0_10px_35px_rgba(0,0,0,0.15)] flex justify-between items-center relative h-[65px] md:h-[75px]">
+        
+        <!-- Left Nav Links -->
+        <div class="hidden lg:flex items-center gap-6 xl:gap-8">
+            <a class="font-label-lg text-label-lg text-primary border-b-2 border-secondary pb-1 whitespace-nowrap hover:text-secondary font-bold transition-all uppercase tracking-wider" href="index.html">Home</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary whitespace-nowrap hover:text-secondary font-bold transition-all uppercase tracking-wider" href="heritage.html">About Us</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary whitespace-nowrap hover:text-secondary font-bold transition-all uppercase tracking-wider" href="menu.html">Menu</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary whitespace-nowrap hover:text-secondary font-bold transition-all uppercase tracking-wider" href="gallery.html">Gallery</a>
+        </div>
+        
+        <!-- Center Floating Logo (Transparent & Large Breaking Logo - Desktop Only) -->
+        <div class="absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 z-30 hidden lg:block">
+            <a href="index.html" class="block">
+                <img alt="Gulab Ganj Logo" class="w-20 h-20 md:w-24 md:h-24 object-contain mx-auto filter drop-shadow-[0_4px_12px_rgba(201,162,39,0.5)]" src="logo.png"/>
+            </a>
+        </div>
+
+        <!-- Placeholder for center shield space on larger screens -->
+        <div class="w-24 md:w-36 lg:block hidden"></div>
+        
+        <!-- Right Nav Links -->
+        <div class="hidden lg:flex items-center gap-6 xl:gap-8">
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary whitespace-nowrap hover:text-secondary font-bold transition-all uppercase tracking-wider" href="branches.html">Branches</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary whitespace-nowrap hover:text-secondary font-bold transition-all uppercase tracking-wider" href="testimonials.html">Reviews</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary whitespace-nowrap hover:text-secondary font-bold transition-all uppercase tracking-wider" href="contact.html">Contact</a>
+            
+            <!-- Elegant Order Online Button -->
+            <a href="order.html" class="bg-primary text-white border border-[#c9a227] px-4 py-2 font-label-lg text-label-md rounded-full hover:bg-transparent hover:text-primary hover:border-primary transition-all duration-300 whitespace-nowrap flex items-center justify-center gap-2 h-9 shadow-sm">
+                <span class="material-symbols-outlined text-sm text-secondary-fixed">shopping_bag</span>
+                ORDER ONLINE
+            </a>
+        </div>
+
+        <!-- Mobile Brand Logo & Menu Trigger (Text Removed, Logo Left) -->
+        <div class="flex justify-between items-center w-full lg:hidden relative z-40">
+            <a href="index.html" class="block">
+                <img alt="Gulab Ganj Logo" class="w-12 h-12 object-contain filter drop-shadow-[0_2px_6px_rgba(201,162,39,0.4)]" src="logo.png"/>
+            </a>
+            <button id="mobile-menu-trigger" class="text-primary focus:outline-none p-2 transition-transform duration-300 active:scale-95" aria-label="Toggle Menu">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+            </button>
+        </div>
+
+    </div>
+</div>
+<!-- Mobile Menu Panel (Ivory Dropdown Card - Seamlessly flowing from header) -->
+        <div id="mobile-menu" class="hidden absolute top-full mt-3 left-4 right-4 bg-[#fdfbf7] border-2 border-[#c9a227] rounded-[24px] flex flex-col items-center py-6 px-4 gap-4 shadow-[0_15px_35px_rgba(107,1,25,0.15)] z-40 origin-top transform scale-y-95 opacity-0">
+            <a class="font-label-lg text-label-lg text-primary font-bold border-b border-secondary/20 pb-1 w-full text-center uppercase tracking-wider" href="index.html">Home</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary font-bold w-full text-center uppercase tracking-wider" href="heritage.html">About Us</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary font-bold w-full text-center uppercase tracking-wider" href="menu.html">Menu</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary font-bold w-full text-center uppercase tracking-wider" href="gallery.html">Gallery</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary font-bold w-full text-center uppercase tracking-wider" href="branches.html">Branches</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary font-bold w-full text-center uppercase tracking-wider" href="testimonials.html">Reviews</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary font-bold w-full text-center uppercase tracking-wider" href="contact.html">Contact</a>
+            
+            <div class="flex flex-col gap-3 w-full pt-4 border-t border-[#c9a227]/20">
+                <a href="order.html" class="bg-primary text-white border border-[#c9a227] py-2.5 text-center font-label-lg text-label-md rounded-full hover:bg-[#c9a227] hover:text-primary transition-all duration-300 shadow-sm flex items-center justify-center gap-2">
+                    <span class="material-symbols-outlined text-sm text-secondary-fixed">shopping_bag</span>
+                    ORDER ONLINE
+                </a>
+                <button class="border border-primary text-primary py-2.5 text-center font-label-lg text-label-md rounded-full hover:bg-primary hover:text-white transition-all duration-300">
+                    Log In
+                </button>
+                <a href="booking.html" class="bg-[#ffe08e] text-primary border border-[#c9a227] py-2.5 text-center font-label-lg text-label-md rounded-full font-bold hover:bg-transparent transition-all duration-300 shadow-sm flex items-center justify-center gap-2">
+                    <span class="material-symbols-outlined text-sm text-primary">calendar_today</span>
+                    BOOK TABLE
+                </a>
+            </div>
+        </div>
+</nav>
+</div>
+<!-- Floating Left Action Bar -->
+<div class="hidden lg:flex fixed left-4 top-1/2 -translate-y-1/2 z-50 bg-primary/95 backdrop-blur-md border border-[#c9a227] rounded-full px-2 py-4 flex flex-col items-center gap-4 shadow-xl">
+    <a href="https://wa.me/919466688508" class="text-secondary-fixed hover:scale-110 transition-transform p-1.5 flex items-center justify-center" aria-label="WhatsApp">
+        <span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">chat</span>
+    </a>
+    <div class="w-6 h-px bg-[#c9a227]/30"></div>
+    <a href="tel:+919466688508" class="text-secondary-fixed hover:scale-110 transition-transform p-1.5 flex items-center justify-center" aria-label="Call">
+        <span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">call</span>
+    </a>
+    <div class="w-6 h-px bg-[#c9a227]/30"></div>
+    <a href="branches.html" class="text-secondary-fixed hover:scale-110 transition-transform p-1.5 flex items-center justify-center" aria-label="Branches">
+        <span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">location_on</span>
+    </a>
+</div>
+<!-- Hero Section -->
+<header class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A cinematic, high-contrast photograph of a grand Indian restaurant interior with warm ambient lighting, candle-lit tables, and ornate architectural details. The atmosphere is luxurious and inviting, featuring rich textures and deep maroon and gold accents typical of a royal Rajasthani palace setting. The mood is sophisticated and celebratory." src="hero.png"/>
+<div class="absolute inset-0 bg-black/60 backdrop-blur-[1px]"></div>
+</div>
+<div class="relative z-10 text-center px-margin-mobile md:px-margin-desktop max-w-5xl mt-24">
+    <!-- Welcome To with gold ornaments -->
+    <div class="flex items-center justify-center gap-4 mb-6">
+        <span class="h-px w-8 bg-[#c9a227]/50 block"></span>
+        <span class="text-[#c9a227] text-xs md:text-sm font-bold tracking-[0.3em] uppercase flex items-center gap-2">
+            <span class="text-[10px]">⚜</span> Welcome To <span class="text-[10px]">⚜</span>
+        </span>
+        <span class="h-px w-8 bg-[#c9a227]/50 block"></span>
+    </div>
+    
+    <!-- Large Cinematic Title -->
+    <h1 class="font-display-lg text-3xl md:text-6xl text-white font-bold tracking-[0.08em] uppercase mb-6 drop-shadow-md">
+        The Gulab Ganj Restaurant
+    </h1>
+    
+    <!-- Subtitles -->
+    <p class="font-headline-sm text-lg md:text-2xl text-[#c9a227] tracking-[0.1em] font-medium mb-2 uppercase">
+        Pure Vegetarian Dining Experience
+    </p>
+    <p class="text-white/90 text-sm md:text-lg italic font-light tracking-wider mb-8">
+        Where Tradition Meets Taste
+    </p>
+    
+    <!-- Scroll Ornament -->
+    <div class="flex items-center justify-center mb-12">
+        <span class="text-[#c9a227] text-2xl animate-pulse">⚜</span>
+    </div>
+    
+    <!-- Styled CTA Buttons -->
+    <div class="flex flex-col md:flex-row gap-6 justify-center items-center">
+        <a href="menu.html" class="bg-primary text-white border border-[#c9a227] px-8 py-3.5 rounded-full font-label-lg text-label-lg hover:bg-[#c9a227] hover:text-primary transition-all duration-300 flex items-center gap-3 shadow-lg w-full md:w-auto justify-center">
+            <span class="material-symbols-outlined text-lg text-[#c9a227]" style="font-variation-settings: 'FILL' 1;">menu_book</span>
+            EXPLORE MENU
+        </a>
+        <a href="booking.html" class="bg-[#fdfbf7] text-primary border border-[#c9a227] px-8 py-3.5 rounded-full font-label-lg text-label-lg hover:bg-transparent hover:text-white transition-all duration-300 flex items-center gap-3 shadow-lg w-full md:w-auto justify-center">
+            <span class="material-symbols-outlined text-lg text-primary" style="font-variation-settings: 'FILL' 1;">calendar_today</span>
+            BOOK A TABLE
+        </a>
+    </div>
+</div>
+<div class="absolute bottom-10 left-0 right-0 mx-auto w-fit animate-bounce flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary-fixed text-4xl block text-center">keyboard_double_arrow_down</span>
+</div>
+</header>
+<!-- ═══════════════════ ABOUT / HERITAGE ═══════════════════ -->
+<section class="py-20 md:py-28 bg-background relative overflow-hidden" id="heritage">
+  <div class="absolute inset-0 pointer-events-none opacity-[0.03]" style="background-image:url('https://www.transparenttextures.com/patterns/natural-paper.png');"></div>
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+      <!-- Left: Text -->
+      <div class="fade-up">
+        <span class="text-secondary font-label-lg text-xs uppercase tracking-[0.3em] block mb-3">Our Story</span>
+        <h2 class="font-headline-lg text-3xl md:text-4xl lg:text-5xl text-primary font-bold mb-6 leading-tight">A Legacy of<br/>Royal Flavors</h2>
+        <div class="h-0.5 w-16 bg-[#c9a227] mb-6"></div>
+        <p class="font-body-lg text-body-lg text-on-surface-variant mb-6 leading-relaxed">
+          The Gulab Ganj is more than just a restaurant — it is a culinary sanctuary dedicated to the timeless art of pure vegetarian dining. Born from a deep love for tradition and taste, we bring to your table the warmth and richness of India's finest home-style cooking.
+        </p>
+        <blockquote class="border-l-4 border-[#c9a227] pl-5 py-2 mb-8 italic text-on-surface-variant/80 font-body-md text-base leading-relaxed">
+          "Every spice is hand-ground, every recipe passed down with love, and every guest treated with the reverence of family."
+        </blockquote>
+        <a href="heritage.html" class="inline-flex items-center gap-2 font-label-lg text-label-lg text-primary hover:text-secondary transition-colors duration-300 font-bold uppercase tracking-wider">
+          Read Our Full Story <span class="material-symbols-outlined">arrow_forward</span>
+        </a>
+      </div>
+      <!-- Right: Image -->
+      <div class="relative fade-up">
+        <div class="absolute -inset-3 border border-[#c9a227]/25 rounded-3xl transform rotate-2 hidden md:block"></div>
+        <div class="absolute -inset-3 border border-primary/10 rounded-3xl transform -rotate-2 hidden md:block"></div>
+        <img class="relative w-full aspect-[4/5] object-cover rounded-2xl shadow-2xl" alt="Traditional Indian cooking heritage"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdIcmti3p6i1jQDsV3H8TG7rOGg0O4WJJQ6S65CMB375YB8lSA9EOh2jO7wLgSL02-lBaUS8vXdYTQr7g32ripnb1x7ps1QYuyFMkLT6MWEDrKAS3RMc-JvETjByF1wBaniMt1UxGqx5tB5zY6hnU9F7QAwsoDQe0mzAfG_IdlkQOgggbKcI_oFzlgebZUktKr_sjC9L7BdhbXw5QoY-1WRLmRuhpahx4C1-lHSxn7mMkX5VXzVjcPLMdNDkMIXCuNphOlx7YhDeE"/>
+        <!-- Badge -->
+        <div class="absolute -bottom-5 -right-3 md:-right-5 bg-primary text-white rounded-2xl px-5 py-4 shadow-xl border border-[#c9a227]/30 text-center">
+          <span class="font-display-lg text-3xl font-bold text-[#c9a227] block leading-none">4.9★</span>
+          <span class="text-xs text-white/70 font-label-lg uppercase tracking-wider">Guest Rating</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ WHY CHOOSE US ═══════════════════ -->
+<section class="py-16 md:py-20 bg-primary overflow-hidden">
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-6 md:gap-8 text-center">
+      <div class="fade-up flex flex-col items-center gap-3">
+        <div class="w-16 h-16 rounded-full border border-[#c9a227]/50 flex items-center justify-center hover:bg-[#c9a227]/10 transition-all duration-300">
+          <span class="material-symbols-outlined text-[#c9a227] text-3xl" style="font-variation-settings:'FILL' 1;">eco</span>
+        </div>
+        <span class="font-label-lg text-label-lg text-secondary-fixed tracking-widest uppercase text-xs">Pure Veg</span>
+      </div>
+      <div class="fade-up flex flex-col items-center gap-3" style="transition-delay:80ms">
+        <div class="w-16 h-16 rounded-full border border-[#c9a227]/50 flex items-center justify-center hover:bg-[#c9a227]/10 transition-all duration-300">
+          <span class="material-symbols-outlined text-[#c9a227] text-3xl" style="font-variation-settings:'FILL' 1;">family_restroom</span>
+        </div>
+        <span class="font-label-lg text-label-lg text-secondary-fixed tracking-widest uppercase text-xs">Family Friendly</span>
+      </div>
+      <div class="fade-up flex flex-col items-center gap-3" style="transition-delay:160ms">
+        <div class="w-16 h-16 rounded-full border border-[#c9a227]/50 flex items-center justify-center hover:bg-[#c9a227]/10 transition-all duration-300">
+          <span class="material-symbols-outlined text-[#c9a227] text-3xl" style="font-variation-settings:'FILL' 1;">map</span>
+        </div>
+        <span class="font-label-lg text-label-lg text-secondary-fixed tracking-widest uppercase text-xs">Highway Spot</span>
+      </div>
+      <div class="fade-up flex flex-col items-center gap-3" style="transition-delay:240ms">
+        <div class="w-16 h-16 rounded-full border border-[#c9a227]/50 flex items-center justify-center hover:bg-[#c9a227]/10 transition-all duration-300">
+          <span class="material-symbols-outlined text-[#c9a227] text-3xl" style="font-variation-settings:'FILL' 1;">bolt</span>
+        </div>
+        <span class="font-label-lg text-label-lg text-secondary-fixed tracking-widest uppercase text-xs">Fast Service</span>
+      </div>
+      <div class="fade-up col-span-2 sm:col-span-1 flex flex-col items-center gap-3" style="transition-delay:320ms">
+        <div class="w-16 h-16 rounded-full border border-[#c9a227]/50 flex items-center justify-center hover:bg-[#c9a227]/10 transition-all duration-300">
+          <span class="material-symbols-outlined text-[#c9a227] text-3xl" style="font-variation-settings:'FILL' 1;">restaurant</span>
+        </div>
+        <span class="font-label-lg text-label-lg text-secondary-fixed tracking-widest uppercase text-xs">Fresh Kitchen</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ SIGNATURE DISHES ═══════════════════ -->
+<section class="py-20 md:py-28 bg-background" id="menu">
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+    <!-- Header -->
+    <div class="text-center mb-14 fade-up">
+      <span class="text-secondary font-label-lg text-xs uppercase tracking-[0.3em] block mb-2">From Our Kitchen</span>
+      <h2 class="font-headline-lg text-3xl md:text-4xl text-primary font-bold mb-3">Signature Creations</h2>
+      <div class="h-0.5 w-16 bg-[#c9a227] mx-auto mb-4"></div>
+      <p class="font-body-md text-on-surface-variant max-w-xl mx-auto leading-relaxed">A curated selection of our most beloved pure vegetarian masterpieces, prepared with love and tradition.</p>
+    </div>
+
+    <!-- Dish Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+      <!-- Card 1 -->
+      <div class="group bg-white border border-outline-variant/20 rounded-2xl overflow-hidden shadow-sm hover:shadow-[0_12px_40px_rgba(107,1,25,0.12)] transition-all duration-500 fade-up flex flex-col">
+        <div class="overflow-hidden aspect-[4/3]">
+          <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Royal Thali"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZ_XfsakiGsMH-k5sEvPaXLDj5qinaOABel9o2NS12oIcKGefT5cdAGcvM9shHM8McVdpexjWlRZmBFQF5YjdY5v8GH-CZpMXJTVgpMQ-QULi7mEa1Yb1uVhf72rOodFJStvfQk6EDKivtFM-wLh9oaXQPoZGyMMPFS6EEijczfsm3F5a_RhF_tOPH_oQK9S3Ld10JAp1VDkAPRO-Jt66XrSUzUvhmrsCmdYAEHQMqrBf0cvlsYAMbNqfN95hPcmfyjICWl4Y86Ik"/>
+        </div>
+        <div class="p-6 flex flex-col flex-1">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="font-headline-sm text-lg text-primary font-bold">The Royal Thali</h3>
+            <span class="text-secondary font-bold text-sm">₹549</span>
+          </div>
+          <p class="font-body-md text-sm text-on-surface-variant/80 mb-5 flex-grow leading-relaxed">Dal Baati Churma, Gatte ki Sabzi, saffron-infused rice and artisan breads — a complete royal feast.</p>
+          <a href="order.html" class="w-full text-center block border-2 border-primary text-primary py-3 rounded-xl font-label-lg text-xs font-bold group-hover:bg-primary group-hover:text-white transition-all duration-300 uppercase tracking-wider">Order Now</a>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="group bg-white border border-outline-variant/20 rounded-2xl overflow-hidden shadow-sm hover:shadow-[0_12px_40px_rgba(107,1,25,0.12)] transition-all duration-500 fade-up flex flex-col" style="transition-delay:100ms">
+        <div class="overflow-hidden aspect-[4/3]">
+          <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Paneer Peshawari"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgSR9F7wsH2oKwg8dZwGEEqTdabHHZOjzbAdxGHE7n_37Syu6gjNT_Y-myEbVDpn_C1bpkd2A1aCnEsAIBDn2dNS-XnOZr27A8gFPWUsnsiEZcq8iMYq8Fg6nOIzuhVJcA3KbcHsNOpnek4ep8QkeRrQFep1aGxauMS1xmzKKbj4oANGezQ6VvhK_Y0qDTsbf9ZA5n-1O2W7eXXsZRAutBulLiKrYgvgyYfDLRR16KBEBM9h8hb_HQfR6oAvLZ3iiRIDVsNSogh7o"/>
+        </div>
+        <div class="p-6 flex flex-col flex-1">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="font-headline-sm text-lg text-primary font-bold">Paneer Peshawari</h3>
+            <span class="text-secondary font-bold text-sm">₹380</span>
+          </div>
+          <p class="font-body-md text-sm text-on-surface-variant/80 mb-5 flex-grow leading-relaxed">Velvety paneer simmered in a smoky, nut-based gravy with hand-picked whole spices — rich and aromatic.</p>
+          <a href="order.html" class="w-full text-center block border-2 border-primary text-primary py-3 rounded-xl font-label-lg text-xs font-bold group-hover:bg-primary group-hover:text-white transition-all duration-300 uppercase tracking-wider">Order Now</a>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="group bg-white border border-outline-variant/20 rounded-2xl overflow-hidden shadow-sm hover:shadow-[0_12px_40px_rgba(107,1,25,0.12)] transition-all duration-500 fade-up flex flex-col sm:col-span-2 lg:col-span-1" style="transition-delay:200ms">
+        <div class="overflow-hidden aspect-[4/3]">
+          <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Gulab-e-Ganj Dessert"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOwY-ASZaIu25cX4Q2O8fu0qBIIEYiKCj3G2V-iZuGu5oGsInu90ME7GihhS9QQAt7wY-3jrN3WbyVcjdjcNSnmAkZQv1T7eVSWfTG8nswf52czsvUrS-o4ThiixeQl4vNPfH3gvY131LLjlgVSrKYrsrkgG0O0KqkGIkmrIukvYxAlbyPyOoNo9U5XA0pKFcCV8BmXFttBxCYuoloK-IW-dTjYy7_2rGvjZx0TntkOiv5pNzNH9qmoezaK5uobUzEnnxpNYpAUIU"/>
+        </div>
+        <div class="p-6 flex flex-col flex-1">
+          <div class="flex justify-between items-start mb-2">
+            <h3 class="font-headline-sm text-lg text-primary font-bold">Gulab-e-Ganj</h3>
+            <span class="text-secondary font-bold text-sm">₹220</span>
+          </div>
+          <p class="font-body-md text-sm text-on-surface-variant/80 mb-5 flex-grow leading-relaxed">Our signature rose-infused dumplings served warm with saffron milk and crushed pistachios — simply irresistible.</p>
+          <a href="order.html" class="w-full text-center block border-2 border-primary text-primary py-3 rounded-xl font-label-lg text-xs font-bold group-hover:bg-primary group-hover:text-white transition-all duration-300 uppercase tracking-wider">Order Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- View Full Menu CTA -->
+    <div class="text-center mt-12 fade-up">
+      <a href="menu.html" class="inline-flex items-center gap-2 px-10 py-4 border-2 border-primary text-primary font-bold text-label-lg rounded-full hover:bg-primary hover:text-white transition-all duration-300 uppercase tracking-wider">
+        <span class="material-symbols-outlined">menu_book</span>
+        Explore Full Menu
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ BRANCHES ═══════════════════ -->
+<section class="py-20 md:py-28 bg-surface-container-low" id="branches">
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+    <!-- Header -->
+    <div class="text-center mb-14 fade-up">
+      <span class="text-secondary font-label-lg text-xs uppercase tracking-[0.3em] block mb-2">Our Presence</span>
+      <h2 class="font-headline-lg text-3xl md:text-4xl text-primary font-bold mb-3">Explore Our Branches</h2>
+      <div class="h-0.5 w-16 bg-[#c9a227] mx-auto"></div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+      <!-- NH-8 Branch -->
+      <div class="bg-primary rounded-3xl p-8 md:p-10 border border-[#c9a227]/30 shadow-xl fade-up relative overflow-hidden">
+        <div class="absolute -right-8 -bottom-8 opacity-5 pointer-events-none">
+          <span class="material-symbols-outlined text-white" style="font-size:180px; font-variation-settings:'FILL' 1;">directions_car</span>
+        </div>
+        <div class="relative z-10">
+          <div class="flex items-start justify-between mb-5">
+            <div>
+              <span class="inline-block text-[#c9a227] text-xs font-bold uppercase tracking-widest mb-2 font-label-lg">🛣 Highway Outlet</span>
+              <h3 class="font-headline-sm text-xl md:text-2xl text-white font-bold">NH-8 Branch</h3>
+            </div>
+            <div class="bg-[#c9a227]/20 text-[#c9a227] p-3 rounded-full flex-shrink-0">
+              <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">stars</span>
+            </div>
+          </div>
+          <p class="text-white/65 text-sm mb-2 flex items-center gap-2">
+            <span class="material-symbols-outlined text-[#c9a227] text-base" style="font-variation-settings:'FILL' 1;">location_on</span>
+            Hans Resort, 91 Milestone, NH-8, Kasola Chowk, Rewari
+          </p>
+          <p class="text-white/65 text-sm mb-6 flex items-center gap-2">
+            <span class="material-symbols-outlined text-[#c9a227] text-base" style="font-variation-settings:'FILL' 1;">schedule</span>
+            Open: 8:00 AM – 11:00 PM · Every Day
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="https://maps.google.com/?q=THE+GULAB+GANJ+RESTAURANT+NH8+Rewari" target="_blank" rel="noopener noreferrer"
+              class="flex-1 bg-[#c9a227] text-primary py-3 rounded-2xl font-bold text-xs text-center font-label-lg hover:bg-secondary-fixed transition-all uppercase tracking-wider">Get Directions</a>
+            <a href="tel:+919466688508" class="flex-1 border border-white/30 text-white py-3 rounded-2xl font-bold text-xs text-center font-label-lg hover:bg-white/10 transition-all uppercase tracking-wider">Call Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- City Branch -->
+      <div class="bg-white rounded-3xl p-8 md:p-10 border border-[#c9a227]/20 shadow-md fade-up relative overflow-hidden" style="transition-delay:120ms">
+        <div class="absolute -right-8 -bottom-8 opacity-5 pointer-events-none">
+          <span class="material-symbols-outlined text-primary" style="font-size:180px; font-variation-settings:'FILL' 1;">location_city</span>
+        </div>
+        <div class="relative z-10">
+          <div class="flex items-start justify-between mb-5">
+            <div>
+              <span class="inline-block text-secondary text-xs font-bold uppercase tracking-widest mb-2 font-label-lg">🏙 City Outlet</span>
+              <h3 class="font-headline-sm text-xl md:text-2xl text-primary font-bold">City Branch</h3>
+            </div>
+            <div class="bg-secondary/10 text-secondary p-3 rounded-full flex-shrink-0">
+              <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">apartment</span>
+            </div>
+          </div>
+          <p class="text-on-surface-variant text-sm mb-2 flex items-center gap-2">
+            <span class="material-symbols-outlined text-secondary text-base" style="font-variation-settings:'FILL' 1;">location_on</span>
+            Circular Rd, Near Gurudwara, Railway Road, Rewari
+          </p>
+          <p class="text-on-surface-variant text-sm mb-6 flex items-center gap-2">
+            <span class="material-symbols-outlined text-secondary text-base" style="font-variation-settings:'FILL' 1;">schedule</span>
+            Open: 8:00 AM – 11:00 PM · Every Day
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="https://maps.google.com/?q=The+Gulab+Ganj+Restaurant+Rewari+City" target="_blank" rel="noopener noreferrer"
+              class="flex-1 bg-primary text-white py-3 rounded-2xl font-bold text-xs text-center font-label-lg hover:bg-primary/90 transition-all uppercase tracking-wider">Get Directions</a>
+            <a href="tel:+919466688508" class="flex-1 border-2 border-primary text-primary py-3 rounded-2xl font-bold text-xs text-center font-label-lg hover:bg-primary hover:text-white transition-all uppercase tracking-wider">Call Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ GALLERY ═══════════════════ -->
+<section class="py-20 md:py-28 bg-background" id="gallery">
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="text-center mb-12 fade-up">
+      <span class="text-secondary font-label-lg text-xs uppercase tracking-[0.3em] block mb-2">Visual Feast</span>
+      <h2 class="font-headline-lg text-3xl md:text-4xl text-primary font-bold mb-3">A Glimpse Inside</h2>
+      <div class="h-0.5 w-16 bg-[#c9a227] mx-auto"></div>
+    </div>
+    <!-- Masonry Grid -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
+      <div class="space-y-3 md:space-y-4">
+        <div class="overflow-hidden rounded-xl aspect-[3/4]"><img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 border border-[#c9a227]/20" alt="Restaurant entrance" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIuJ7dq_KSTTqcLRVsgwBFrWt4ZFJJOe1ZQOQ-4gqcXrzYsDfgXHpteGdXbJw_hau5cg2PVWKcWvOFXJ-DGqfkZcJtf8wzhzjfne2YjRwBYV8TQK3AyQZ3du2SyuVhqVbuEj4ojzAlFx-HZenMv6vnBXmHgrSBo9dzg_HJ7ZA7h_WEiK6Ft6-c0pztxUWBGCGfwHN4_adwhQTTohA7UqN8XgxZ-5YHEu6eEI4j_kxlpr_dNVFxYWy0E2SSGF-40FBP3UG9oE03AQM"/></div>
+        <div class="overflow-hidden rounded-xl aspect-square"><img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 border border-[#c9a227]/20" alt="Spices" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-G5hcAWnVbWJQY2k-78Ltbnzp6vq3qb7DRo3oZQYlokoETy8UuCNdn6TCa99LI_QPWo8fn0HCu2z_zIKRzVFL0hH6C4IHG4Bs95NbWCKjZYDW35QEyVlJU72gVENypCHI3icZmEcPeU2pihxmiY1uhcDUOHqscljmqoHacPw6agIvsHE-ZMvqzpElBbuqFSDQb0_qMDLQ0B6qatycoLh-G4hqHjXAtSmCUhuUHMBQxsYVA5MNXlLSphPJJI-H8oHUCWNU6SVRVLg"/></div>
+      </div>
+      <div class="space-y-3 md:space-y-4 mt-6 md:mt-8">
+        <div class="overflow-hidden rounded-xl aspect-square"><img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 border border-[#c9a227]/20" alt="Dining table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmJx1qbRpZPhZmGNZD_Oh9af1qk_AnfrUQxwMbG6DtFqmJfjyfO1JL3iuDZb8dtg_ku5jxP955ZFP6odkn-ulqMDmeBIqBbFbt4Zk6EiXzDQ5m0SIXDSyYJTC3dprBYXggRKa7N4ZwubTr0g-d_SR5IFIFd9jbz0-Y5ZeFamCGn-zVKnzfYHm5AZo7Y_38sc_BxqmGRiJR4kSJJ-6MTnARju_2ZQpJOR3pmT0xz2tl-bOj4cifcWXSuP26QFLE8ALx4bovmakk188"/></div>
+        <div class="overflow-hidden rounded-xl aspect-[3/5]"><img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 border border-[#c9a227]/20" alt="Chef at work" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvl1O_cNBJJLGI7tUAhKmYezv62zGbUlu595ChHYGlOhLlC8ZytQT2u055TBnQlhDTuP7Zv4PQ1pdHot06bp5wQRvTJEhIsmqothkGC9Z_ZfXU23NoON7_QCLEj6N3D6orccgSiQBXMPjGbD3zZf3gz_M10MLAS7T6cHgdg2nrxpC6eUGjpOeZyLmXXhHiiRAzcJftUaaY4omcvmAJX308pmILrMVRhj0U1_tdN2HCEGr8M3oSH-joYRuDoeQRnHVFDqUs9zYMvBg"/></div>
+      </div>
+      <div class="space-y-3 md:space-y-4">
+        <div class="overflow-hidden rounded-xl aspect-[3/5]"><img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 border border-[#c9a227]/20" alt="Masala chai" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9uu8r59y8SsDrDGiuJZRHMZV72wiFURJy2V7GyWigrbrKm6oldNjzFWqyay5fG318LbzWB1SF8YGjyWYy07GxHLmT5-ZamsCSAJ44i0cnms-HnGEsS9wEQapRmB8ffp5wAm-PSp9V06w2DfvCjMAH90c70o1XzWFOrEhfeexqq5oEAfbDRhBtRi-gZw4xNiX8QTrlI0cpC30jCRb_Ty8GVrOB4T2v5fCc3D9WJVUBNtvWgHKzLwJxR82cmvEQGzM-qrOjQuWThq8"/></div>
+        <div class="overflow-hidden rounded-xl aspect-square"><img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 border border-[#c9a227]/20" alt="Outdoor seating" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_tssCCLHtqyBh1LKS2IM8HMUhntPSxf8E5KIJ6sgcG4r8g9FDGIxeysZFy_gAtnl5aRvhBtILQmECO14jiB-Ti7RYoi9mWKwDTD0GtxxyX3gT1kqCE4fbX8mFZgbByEIcVqFmfql95iyc4ac6pelvzUrhhIvKMA0wukBi-vBxCKcurxz8p0vc81AYAUtR4cBn531uSgf9LwPVAWsN_7-YsHbmWTrFHZ-6gslJd7db7nqpIh21vkXz2vfsYV3i-vDdSh1YIMLjVhg"/></div>
+      </div>
+      <div class="space-y-3 md:space-y-4 mt-10 md:mt-12">
+        <div class="overflow-hidden rounded-xl aspect-square"><img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 border border-[#c9a227]/20" alt="Dessert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSUQ-1ZrFYRjH3wwEG7AiDm2DUtiR_x9sf8gMLVo0VxhrfyQFDBLM-X_11f7_x2jJNoGRvrWL2cfSntHNS-5mLyFMihRi7p8EEiJIeu0HWrNqteivUIfLZc_blI4N_brJanBsdVTKFwvEVZtdCZQpsgct_0EDte2dYSKOd9AjqNaDvk2RPzBRb4iUmg7ob5zeVXHaNlLP5hpsKJcohJpqVVHsxcp_cIvEKufNwGmQv25t9pLqHaXnDy6uk7SCKh83U69E79_IlS70"/></div>
+        <div class="overflow-hidden rounded-xl aspect-[3/4]"><img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 border border-[#c9a227]/20" alt="Marble wall carving" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLFogqkHQNLnDRh5cx46NHSAcTbl5iZLOqzsgGOiQ954Htu7VTbyObYNwsyCm13qWVof9abpghX82tv9qEAgAKkdY1xxWz0tbDNVr_KTn9AlFX9X5wiSg402l8Im6Ru8DxdOc2orxUSSjP75bwoNwNTtUi3aqPMlEx_bH_KdQ8xEOO9rUSdD-JO99ds9Zcyo0oe_yOmGNWYH22iSJWlNDxrYkhzWBFN8i9HyS5zTXx3FPzc-gdhNGFYDmaQ8Ued78rdTtiCouyWlQ"/></div>
+      </div>
+    </div>
+    <div class="text-center mt-10 fade-up">
+      <a href="gallery.html" class="inline-flex items-center gap-2 px-8 py-3.5 border-2 border-primary text-primary font-bold text-label-lg rounded-full hover:bg-primary hover:text-white transition-all duration-300 uppercase tracking-wider">
+        <span class="material-symbols-outlined">photo_library</span>View Full Gallery
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ TESTIMONIALS ═══════════════════ -->
+<section class="py-20 md:py-28 bg-primary relative overflow-hidden">
+  <div class="absolute top-0 left-0 w-48 h-48 text-white/5 pointer-events-none">
+    <span class="material-symbols-outlined" style="font-size:200px; font-variation-settings:'FILL' 1;">format_quote</span>
+  </div>
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center relative z-10">
+    <span class="text-secondary-fixed font-label-lg text-xs uppercase tracking-[0.3em] block mb-2 opacity-70">What Our Guests Say</span>
+    <h2 class="font-headline-lg text-3xl md:text-4xl text-white font-bold mb-10">Voices of Our Patrons</h2>
+
+    <!-- Testimonial Card -->
+    <div class="max-w-3xl mx-auto">
+      <div class="bg-white/5 border border-white/10 rounded-3xl p-8 md:p-12 mb-8">
+        <p class="font-headline-sm text-lg md:text-xl text-secondary-fixed leading-relaxed italic mb-8">
+          "The most authentic vegetarian dining experience I've had. The food is fresh, flavorful and the service is warm and attentive. The Gulab Ganj is now our family's favourite restaurant in Rewari!"
+        </p>
+        <div class="flex items-center justify-center gap-4">
+          <div class="w-12 h-12 rounded-full flex items-center justify-center text-white font-bold text-lg font-headline-sm flex-shrink-0" style="background:linear-gradient(135deg,#6b0119,#c9a227)">A</div>
+          <div class="text-left">
+            <p class="font-bold text-white text-sm">Aditi Sharma</p>
+            <p class="text-white/50 text-xs uppercase tracking-wider">City Branch · Verified Guest</p>
+          </div>
+          <div class="flex text-[#c9a227] ml-2">
+            <span class="material-symbols-outlined text-sm" style="font-variation-settings:'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-sm" style="font-variation-settings:'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-sm" style="font-variation-settings:'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-sm" style="font-variation-settings:'FILL' 1;">star</span>
+            <span class="material-symbols-outlined text-sm" style="font-variation-settings:'FILL' 1;">star</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="testimonials.html" class="inline-flex items-center gap-2 px-8 py-3.5 border-2 border-[#c9a227] text-[#c9a227] font-bold text-label-lg rounded-full hover:bg-[#c9a227] hover:text-primary transition-all duration-300 uppercase tracking-wider">
+      Read All Reviews <span class="material-symbols-outlined">arrow_forward</span>
+    </a>
+  </div>
+</section>
+
+<!-- ═══════════════════ ORDER CTA ═══════════════════ -->
+<section class="py-16 md:py-20 bg-[#ffe08e]">
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row items-center justify-between gap-8">
+    <div class="text-center md:text-left">
+      <h2 class="font-headline-md text-2xl md:text-3xl text-primary font-bold mb-2">Can't Visit Us Today?</h2>
+      <p class="font-body-md text-on-secondary-fixed/70 max-w-md">Order royal vegetarian flavours straight to your doorstep — via Zomato or WhatsApp.</p>
+    </div>
+    <div class="flex flex-col sm:flex-row gap-4 flex-shrink-0">
+      <a href="order.html" class="px-8 py-4 bg-primary text-white font-bold text-label-lg rounded-full hover:scale-105 transition-all shadow-xl flex items-center gap-2 justify-center whitespace-nowrap">
+        <span class="material-symbols-outlined">shopping_bag</span>Order Online
+      </a>
+      <a href="https://wa.me/919466688508" target="_blank" rel="noopener noreferrer" class="px-8 py-4 border-2 border-primary text-primary font-bold text-label-lg rounded-full hover:bg-primary hover:text-white transition-all flex items-center gap-2 justify-center whitespace-nowrap">
+        <span class="material-symbols-outlined">chat</span>WhatsApp Order
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
+<footer class="bg-primary w-full py-12 px-4 md:px-margin-desktop border-t-4 border-secondary-container">
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-container-max mx-auto">
+    <div class="md:col-span-1">
+      <div class="font-headline-sm text-headline-sm text-secondary-fixed mb-4">The Gulab Ganj</div>
+      <p class="text-on-primary/80 font-body-md text-body-md leading-relaxed">Celebrating the grand tapestry of Indian culinary arts through passion, tradition and pure vegetarian excellence.</p>
+      <div class="flex gap-3 mt-5">
+        <a href="https://www.instagram.com/kapilsharma.gg" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full border border-secondary-fixed/30 flex items-center justify-center text-secondary-fixed hover:bg-secondary-fixed hover:text-primary transition-all">
+          <span class="material-symbols-outlined text-base">photo_camera</span>
+        </a>
+        <a href="https://wa.me/919466688508" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full border border-secondary-fixed/30 flex items-center justify-center text-secondary-fixed hover:bg-secondary-fixed hover:text-primary transition-all">
+          <span class="material-symbols-outlined text-base">chat</span>
+        </a>
+        <a href="tel:+919466688508" class="w-9 h-9 rounded-full border border-secondary-fixed/30 flex items-center justify-center text-secondary-fixed hover:bg-secondary-fixed hover:text-primary transition-all">
+          <span class="material-symbols-outlined text-base">call</span>
+        </a>
+      </div>
+    </div>
+    <div>
+      <h4 class="text-secondary-fixed font-bold mb-6 font-label-lg text-label-lg uppercase tracking-wider">Branches</h4>
+      <ul class="space-y-4 text-on-primary/80 font-body-md text-body-md">
+        <li><strong class="text-secondary-fixed block text-xs">NH-8 Branch</strong>Hans Resort, 91 Milestone, NH-8, Kasola Chowk, Rewari</li>
+        <li><strong class="text-secondary-fixed block text-xs">City Branch</strong>Circular Rd, Near Gurudwara, Railway Road, Rewari</li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-secondary-fixed font-bold mb-6 font-label-lg text-label-lg uppercase tracking-wider">Explore</h4>
+      <ul class="space-y-3 text-on-primary/80 font-body-md text-body-md">
+        <li><a class="hover:text-secondary-fixed transition-all" href="heritage.html">About Us</a></li>
+        <li><a class="hover:text-secondary-fixed transition-all" href="menu.html">Royal Menu</a></li>
+        <li><a class="hover:text-secondary-fixed transition-all" href="gallery.html">Gallery</a></li>
+        <li><a class="hover:text-secondary-fixed transition-all" href="branches.html">Branches</a></li>
+        <li><a class="hover:text-secondary-fixed transition-all" href="testimonials.html">Reviews</a></li>
+        <li><a class="hover:text-secondary-fixed transition-all" href="booking.html">Book a Table</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-secondary-fixed font-bold mb-6 font-label-lg text-label-lg uppercase tracking-wider">Contact Us</h4>
+      <ul class="space-y-3 text-on-primary/80 font-body-md text-body-md">
+        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-fixed text-sm">call</span><a href="tel:+919466688508" class="hover:text-secondary-fixed transition-all">+91 94666 88508</a></li>
+        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-fixed text-sm">chat</span><a href="https://wa.me/919466688508" class="hover:text-secondary-fixed transition-all">WhatsApp Us</a></li>
+        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-fixed text-sm">photo_camera</span><a href="https://www.instagram.com/kapilsharma.gg" target="_blank" rel="noopener noreferrer" class="hover:text-secondary-fixed transition-all">@kapilsharma.gg</a></li>
+        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-fixed text-sm">schedule</span>8 AM – 11 PM · Every Day</li>
+      </ul>
+    </div>
+  </div>
+  <div class="max-w-container-max mx-auto mt-12 pt-8 border-t border-on-primary/10 flex flex-col md:flex-row justify-between items-center gap-4">
+    <p class="font-label-md text-label-md text-on-primary/60">© 2025 The Gulab Ganj Restaurant. All Rights Reserved.</p>
+    <p class="font-label-md text-label-md text-on-primary/40 text-sm">Crafted with ❤️ in Rewari</p>
+  </div>
+</footer>
+
+<!-- ── FABs ── -->
+<div class="fixed right-6 bottom-6 flex flex-col gap-4 z-40">
+  <a href="https://wa.me/919466688508" class="bg-primary text-on-primary rounded-full p-4 shadow-lg hover:scale-110 hover:shadow-xl transition-all active:scale-90 group relative flex items-center justify-center border border-[#c9a227]/30">
+    <span class="material-symbols-outlined">chat</span>
+    <span class="absolute right-full mr-4 bg-white text-primary px-3 py-1.5 rounded shadow-md text-xs opacity-0 group-hover:opacity-100 whitespace-nowrap transition-opacity font-bold">WhatsApp Order</span>
+  </a>
+  <a href="booking.html" class="bg-secondary text-on-secondary-fixed rounded-full p-4 shadow-lg hover:scale-110 hover:shadow-xl transition-all active:scale-90 group relative flex items-center justify-center border border-[#c9a227]/30">
+    <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">event_upcoming</span>
+    <span class="absolute right-full mr-4 bg-white text-primary px-3 py-1.5 rounded shadow-md text-xs opacity-0 group-hover:opacity-100 whitespace-nowrap transition-opacity font-bold">Book Table</span>
+  </a>
+</div>
+
+<script>
+        // Smooth reveal on scroll
+        const observerOptions = { root: null, threshold: 0.1, rootMargin: '0px' };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); } });
+        }, observerOptions);
+        document.querySelectorAll('.fade-up').forEach((el) => observer.observe(el));
+
+        // Smart header scroll
+        let lastScrollY = window.scrollY;
+        const mainHeader = document.getElementById('main-header');
+        window.addEventListener('scroll', () => {
+            const currentScrollY = window.scrollY;
+            const nav = document.querySelector('nav');
+            if (currentScrollY > 50) { nav.classList.add('py-1'); nav.classList.remove('py-2', 'lg:py-3'); }
+            else { nav.classList.add('py-2', 'lg:py-3'); nav.classList.remove('py-1'); }
+            if (Math.abs(currentScrollY - lastScrollY) > 5) {
+                if (currentScrollY > lastScrollY && currentScrollY > 120) { mainHeader.classList.add('-translate-y-full'); }
+                else { mainHeader.classList.remove('-translate-y-full'); }
+            }
+            lastScrollY = currentScrollY;
+        });
+
+        // Mobile Menu
+        const trigger = document.getElementById('mobile-menu-trigger');
+        const menu = document.getElementById('mobile-menu');
+        if (trigger && menu) {
+            trigger.addEventListener('click', (e) => {
+                e.stopPropagation();
+                const isHidden = menu.classList.contains('hidden');
+                if (isHidden) {
+                    menu.classList.remove('hidden');
+                    menu.offsetHeight;
+                    menu.style.transition = 'all 0.4s cubic-bezier(0.16, 1, 0.3, 1)';
+                    menu.style.transform = 'scaleY(1)';
+                    menu.style.opacity = '1';
+                    trigger.querySelector('span').textContent = 'close';
+                } else {
+                    menu.style.transition = 'all 0.3s cubic-bezier(0.16, 1, 0.3, 1)';
+                    menu.style.transform = 'scaleY(0.95)';
+                    menu.style.opacity = '0';
+                    setTimeout(() => { menu.classList.add('hidden'); }, 300);
+                    trigger.querySelector('span').textContent = 'menu';
+                }
+            });
+            document.addEventListener('click', (e) => {
+                if (!menu.classList.contains('hidden') && !menu.contains(e.target) && !trigger.contains(e.target)) {
+                    menu.style.transition = 'all 0.3s cubic-bezier(0.16, 1, 0.3, 1)';
+                    menu.style.transform = 'scaleY(0.95)';
+                    menu.style.opacity = '0';
+                    setTimeout(() => { menu.classList.add('hidden'); }, 300);
+                    trigger.querySelector('span').textContent = 'menu';
+                }
+            });
+        }
+
+        // ── Branch Modal Logic ──
+        let selectedExperience = "";
+
+        window.addEventListener('load', () => {
+            let isReload = false;
+            try {
+                const navs = performance.getEntriesByType("navigation");
+                if (navs.length > 0 && navs[0].type === "reload") isReload = true;
+            } catch (e) {
+                if (performance.navigation && performance.navigation.type === 1) isReload = true;
+            }
+            const popupShown = sessionStorage.getItem('gulab_ganj_popup_shown');
+            if (isReload || !popupShown) {
+                const modal = document.getElementById('branch-modal');
+                const modalContent = document.getElementById('branch-modal-content');
+                modal.classList.remove('hidden');
+                modal.offsetHeight;
+                modal.classList.add('opacity-100');
+                modalContent.classList.remove('scale-95', 'opacity-0');
+                modalContent.classList.add('scale-100', 'opacity-100');
+            }
+        });
+
+        window.selectExperience = function(type) {
+            selectedExperience = type;
+            document.querySelectorAll('.experience-card-btn').forEach(card => {
+                card.classList.remove('border-primary', 'bg-primary/5', 'ring-2', 'ring-primary');
+                card.classList.add('border-[#c9a227]/30', 'bg-white');
+            });
+            const activeCard = document.getElementById(`card-choice-${type}`);
+            activeCard.classList.remove('border-[#c9a227]/30', 'bg-white');
+            activeCard.classList.add('border-primary', 'bg-primary/5', 'ring-2', 'ring-primary');
+            const container = document.getElementById('outlet-selector-container');
+            const heading = document.getElementById('outlet-selector-heading');
+            heading.textContent = type === 'online' ? '⚜ Select Branch for Online Delivery ⚜' : '⚜ Select Branch for Dine-in & Takeaway ⚜';
+            container.classList.remove('hidden');
+            container.style.opacity = '0';
+            container.style.maxHeight = '0px';
+            container.offsetHeight;
+            container.style.transition = 'all 0.5s cubic-bezier(0.16, 1, 0.3, 1)';
+            container.style.opacity = '1';
+            container.style.maxHeight = '250px';
+        }
+
+        window.confirmOutletSelection = function(branch) {
+            if (!selectedExperience) return;
+            localStorage.setItem('gulab_ganj_branch', branch);
+            sessionStorage.setItem('gulab_ganj_popup_shown', 'true');
+            if (selectedExperience === 'online') { closeBranchModal(); }
+            else { window.location.href = 'booking.html'; closeBranchModal(); }
+        }
+
+        window.closeBranchModal = function() {
+            sessionStorage.setItem('gulab_ganj_popup_shown', 'true');
+            const modal = document.getElementById('branch-modal');
+            const modalContent = document.getElementById('branch-modal-content');
+            modalContent.style.transition = 'all 0.3s ease-in';
+            modalContent.classList.remove('scale-100', 'opacity-100');
+            modalContent.classList.add('scale-95', 'opacity-0');
+            modal.style.transition = 'all 0.3s ease-in';
+            modal.classList.remove('opacity-100');
+            modal.classList.add('opacity-0');
+            setTimeout(() => { modal.classList.add('hidden'); }, 300);
+        }
+    </script>
+
+    <!-- Royal Branch & Service Selector Modal -->
+    <div id="branch-modal" class="fixed inset-0 z-[100] flex items-start justify-center overflow-y-auto bg-black/60 backdrop-blur-sm transition-all duration-300 p-4 md:py-10 hidden">
+        <div class="bg-[#fdfbf7] max-w-2xl w-full my-auto border-2 border-[#c9a227] p-5 md:p-8 rounded-3xl relative shadow-[0_25px_50px_rgba(107,1,25,0.25)] text-center transform scale-95 opacity-0 transition-all duration-300" id="branch-modal-content">
+            <div class="absolute top-0 left-0 w-8 h-8 border-t-2 border-l-2 border-[#c9a227] opacity-60"></div>
+            <div class="absolute bottom-0 right-0 w-8 h-8 border-b-2 border-r-2 border-[#c9a227] opacity-60"></div>
+            <h2 class="font-headline-sm text-xl md:text-2xl lg:text-3xl font-bold text-primary mb-2">⚜ Experience The Gulab Ganj ⚜</h2>
+            <div class="w-20 h-0.5 bg-[#c9a227] mx-auto mb-4"></div>
+            <p class="font-body-md text-xs md:text-sm text-on-surface-variant/80 mb-6 leading-relaxed max-w-lg mx-auto">How would you like to enjoy our royal Sattvic delicacies today?</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 mb-6 text-left" id="experience-choice-container">
+                <button type="button" onclick="selectExperience('online')" id="card-choice-online" class="experience-card-btn group bg-white hover:bg-primary/5 border-2 border-[#c9a227]/30 hover:border-primary p-4 md:p-6 rounded-2xl text-left transition-all duration-300 shadow-sm flex flex-col justify-between h-full min-h-[110px] md:min-h-[140px] relative overflow-hidden">
+                    <div class="space-y-1 md:space-y-2">
+                        <h3 class="font-headline-sm text-sm md:text-base lg:text-lg font-bold text-primary tracking-wide">ORDER ONLINE</h3>
+                        <p class="font-body-md text-[11px] md:text-xs text-on-surface-variant/70 leading-relaxed">Enjoy freshly prepared royal delicacies delivered warm straight to your doorstep via Zomato.</p>
+                    </div>
+                    <div class="mt-3 md:mt-4 text-[10px] font-bold text-[#c9a227] group-hover:text-primary tracking-wider uppercase flex items-center gap-1">Select Outlet for Delivery &rarr;</div>
+                </button>
+                <button type="button" onclick="selectExperience('dinein')" id="card-choice-dinein" class="experience-card-btn group bg-white hover:bg-primary/5 border-2 border-[#c9a227]/30 hover:border-primary p-4 md:p-6 rounded-2xl text-left transition-all duration-300 shadow-sm flex flex-col justify-between h-full min-h-[110px] md:min-h-[140px] relative overflow-hidden">
+                    <div class="space-y-1 md:space-y-2">
+                        <h3 class="font-headline-sm text-sm md:text-base lg:text-lg font-bold text-primary tracking-wide">DINE-IN / TAKEAWAY</h3>
+                        <p class="font-body-md text-[11px] md:text-xs text-on-surface-variant/70 leading-relaxed">Reserve a pristine dining table for royal hospitality or place your self-pickup order.</p>
+                    </div>
+                    <div class="mt-3 md:mt-4 text-[10px] font-bold text-[#c9a227] group-hover:text-primary tracking-wider uppercase flex items-center gap-1">Select Outlet to Proceed &rarr;</div>
+                </button>
+            </div>
+            <div id="outlet-selector-container" class="hidden overflow-hidden space-y-4 text-left border-t border-[#c9a227]/20 pt-6">
+                <h4 id="outlet-selector-heading" class="text-[11px] font-bold text-primary tracking-widest uppercase text-center mb-4">⚜ Select Branch for Online Delivery ⚜</h4>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-4 max-w-xl mx-auto">
+                    <button type="button" onclick="confirmOutletSelection('nh8')" class="w-full bg-white hover:bg-primary/5 border border-[#c9a227]/30 hover:border-primary p-3 md:p-4 rounded-xl text-center transition-all shadow-sm font-bold text-xs text-primary flex flex-col justify-center items-center gap-1">
+                        <span class="text-sm font-bold">NH-8 Branch</span>
+                        <span class="text-[9px] text-[#c9a227] tracking-wider uppercase font-semibold">Hans Resort, Kasola Chowk</span>
+                    </button>
+                    <button type="button" onclick="confirmOutletSelection('city')" class="w-full bg-white hover:bg-primary/5 border border-[#c9a227]/30 hover:border-primary p-3 md:p-4 rounded-xl text-center transition-all shadow-sm font-bold text-xs text-primary flex flex-col justify-center items-center gap-1">
+                        <span class="text-sm font-bold">City Branch</span>
+                        <span class="text-[9px] text-[#c9a227] tracking-wider uppercase font-semibold">Circular Road, Rewari</span>
+                    </button>
+                </div>
+            </div>
+            <button onclick="closeBranchModal()" class="text-[10px] font-bold text-on-surface-variant/60 hover:text-primary transition-colors underline block mx-auto mt-6 uppercase tracking-wider">Just browsing? Explore Site First</button>
+        </div>
+    </div>
+</body></html>

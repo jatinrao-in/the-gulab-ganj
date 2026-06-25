@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth light overflow-x-hidden" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FAQ &amp; Legal | The Gulab Ganj</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-container": "#735a00",
+                    "primary-container": "#8b1e2d",
+                    "background": "#fcf9f8",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-tint": "#a93441",
+                    "surface-container": "#f0eded",
+                    "error": "#ba1a1a",
+                    "surface-dim": "#dcd9d9",
+                    "on-error": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "primary-fixed": "#ffdada",
+                    "on-surface": "#1b1c1c",
+                    "inverse-surface": "#303030",
+                    "inverse-on-surface": "#f3f0f0",
+                    "surface-container-highest": "#e4e2e1",
+                    "on-primary-fixed": "#40000b",
+                    "error-container": "#ffdad6",
+                    "primary-fixed-dim": "#ffb3b4",
+                    "on-primary-fixed-variant": "#881c2b",
+                    "on-primary-container": "#ff9da0",
+                    "on-tertiary-fixed": "#1d1b16",
+                    "outline-variant": "#debfbf",
+                    "tertiary-fixed-dim": "#cbc6bd",
+                    "surface-container-high": "#eae7e7",
+                    "on-background": "#1b1c1c",
+                    "on-tertiary-container": "#bdb8b0",
+                    "surface": "#fcf9f8",
+                    "secondary-fixed-dim": "#ecc246",
+                    "tertiary-fixed": "#e7e2d9",
+                    "secondary-fixed": "#ffe08e",
+                    "on-tertiary-fixed-variant": "#494640",
+                    "secondary-container": "#fed255",
+                    "surface-bright": "#fcf9f8",
+                    "secondary": "#755b00",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed": "#241a00",
+                    "on-secondary": "#ffffff",
+                    "tertiary-container": "#4c4942",
+                    "tertiary": "#35322d",
+                    "on-primary": "#ffffff",
+                    "on-surface-variant": "#574142",
+                    "on-secondary-fixed-variant": "#584400",
+                    "surface-variant": "#e4e2e1",
+                    "inverse-primary": "#ffb3b4",
+                    "surface-container-low": "#f6f3f2",
+                    "outline": "#8b7171",
+                    "primary": "#6b0119"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "gutter": "24px",
+                    "container-max": "1280px",
+                    "margin-mobile": "20px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Poppins"],
+                    "label-lg": ["Poppins"],
+                    "label-md": ["Poppins"],
+                    "headline-md": ["Cinzel"],
+                    "body-md": ["Poppins"],
+                    "display-lg": ["Cinzel"],
+                    "headline-lg-mobile": ["Cinzel"],
+                    "headline-sm": ["Cinzel"],
+                    "headline-lg": ["Cinzel"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .mandala-bg {
+            background-image: radial-gradient(circle at center, transparent 0%, transparent 100%), 
+                              linear-gradient(rgba(252, 249, 248, 0.96), rgba(252, 249, 248, 0.96));
+            position: relative;
+        }
+        .mandala-bg::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            opacity: 0.03;
+            background-image: url("https://www.transparenttextures.com/patterns/pinstripe-dark.png");
+            pointer-events: none;
+        }
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        .accordion-item.active .accordion-content {
+            max-height: 200px;
+        }
+        .accordion-item.active .chevron {
+            transform: rotate(180deg);
+        }
+        .antique-border {
+            border-image: linear-gradient(to right, transparent, #755b00, transparent) 1;
+            border-bottom: 1px solid;
+        }
+    </style>
+<style> html { scroll-padding-top: 150px; } </style>
+</head>
+<body class="bg-background text-on-surface font-body-md mandala-bg min-h-screen">
+<div id="main-header" class="fixed top-0 left-0 w-full z-50 transition-transform duration-500 ease-in-out">
+<!-- Top Contact Bar -->
+<div class="hidden lg:flex w-full h-12 bg-primary border-b border-outline-variant/20 items-center justify-between px-4 md:px-margin-desktop text-white text-[11px] font-body-md shadow-sm">
+    <div class="flex items-center gap-6">
+        <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-secondary-fixed text-lg" style="font-variation-settings: 'FILL' 1;">location_on</span>
+            <div>
+                <span class="font-bold text-secondary-fixed block leading-tight">NH-8 Branch</span>
+                <span class="text-white/70 block text-[9px] leading-tight">Hans Resort, 91 Milestone, NH-8, Kasola Chowk, Rewari</span>
+            </div>
+        </div>
+        <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-secondary-fixed text-lg" style="font-variation-settings: 'FILL' 1;">location_on</span>
+            <div>
+                <span class="font-bold text-secondary-fixed block leading-tight">City Branch</span>
+                <span class="text-white/70 block text-[9px] leading-tight">Circular Rd, Near Gurudwara, Railway Road, Rewari</span>
+            </div>
+        </div>
+    </div>
+    <div class="flex items-center gap-6">
+        <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-secondary-fixed text-lg" style="font-variation-settings: 'FILL' 1;">schedule</span>
+            <div>
+                <span class="font-bold text-secondary-fixed block leading-tight">08:00 AM - 11:00 PM</span>
+                <span class="text-white/70 block text-[9px] leading-tight">Open Every Day</span>
+            </div>
+        </div>
+        <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-secondary-fixed text-lg" style="font-variation-settings: 'FILL' 1;">call</span>
+            <div>
+                <span class="font-bold text-secondary-fixed block leading-tight">+91 94666 88508</span>
+                <span class="text-white/70 block text-[9px] leading-tight">Call for Reservation</span>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Top Navigation Bar -->
+<nav class="relative w-full px-4 md:px-margin-desktop py-2 lg:py-3 transition-all duration-300">
+<div class="max-w-container-max mx-auto relative flex items-center justify-between">
+    <!-- Curved Ivory Band -->
+    <div class="w-full bg-[#fdfbf7] text-[#6b0119] rounded-[40px] border-2 border-[#c9a227] px-6 md:px-10 py-3 shadow-[0_10px_35px_rgba(0,0,0,0.15)] flex justify-between items-center relative h-[65px] md:h-[75px]">
+        
+        <!-- Left Nav Links -->
+        <div class="hidden lg:flex items-center gap-6 xl:gap-8">
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary whitespace-nowrap hover:text-secondary font-bold transition-all uppercase tracking-wider" href="index.html">Home</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary whitespace-nowrap hover:text-secondary font-bold transition-all uppercase tracking-wider" href="heritage.html">About Us</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary whitespace-nowrap hover:text-secondary font-bold transition-all uppercase tracking-wider" href="menu.html">Menu</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary whitespace-nowrap hover:text-secondary font-bold transition-all uppercase tracking-wider" href="gallery.html">Gallery</a>
+        </div>
+        
+        <!-- Center Floating Logo (Transparent & Large Breaking Logo - Desktop Only) -->
+        <div class="absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 z-30 hidden lg:block">
+            <a href="index.html" class="block">
+                <img alt="Gulab Ganj Logo" class="w-20 h-20 md:w-24 md:h-24 object-contain mx-auto filter drop-shadow-[0_4px_12px_rgba(201,162,39,0.5)]" src="logo.png"/>
+            </a>
+        </div>
+
+        <!-- Placeholder for center shield space on larger screens -->
+        <div class="w-24 md:w-36 lg:block hidden"></div>
+        
+        <!-- Right Nav Links -->
+        <div class="hidden lg:flex items-center gap-6 xl:gap-8">
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary whitespace-nowrap hover:text-secondary font-bold transition-all uppercase tracking-wider" href="branches.html">Branches</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary whitespace-nowrap hover:text-secondary font-bold transition-all uppercase tracking-wider" href="testimonials.html">Reviews</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary whitespace-nowrap hover:text-secondary font-bold transition-all uppercase tracking-wider" href="contact.html">Contact</a>
+            
+            <!-- Elegant Order Online Button -->
+            <a href="order.html" class="bg-primary text-white border border-[#c9a227] px-4 py-2 font-label-lg text-label-md rounded-full hover:bg-transparent hover:text-primary hover:border-primary transition-all duration-300 whitespace-nowrap flex items-center justify-center gap-2 h-9 shadow-sm">
+                <span class="material-symbols-outlined text-sm text-secondary-fixed">shopping_bag</span>
+                ORDER ONLINE
+            </a>
+        </div>
+
+        <!-- Mobile Brand Logo & Menu Trigger (Text Removed, Logo Left) -->
+        <div class="flex justify-between items-center w-full lg:hidden relative z-40">
+            <a href="index.html" class="block">
+                <img alt="Gulab Ganj Logo" class="w-12 h-12 object-contain filter drop-shadow-[0_2px_6px_rgba(201,162,39,0.4)]" src="logo.png"/>
+            </a>
+            <button id="mobile-menu-trigger" class="text-primary focus:outline-none p-2 transition-transform duration-300 active:scale-95" aria-label="Toggle Menu">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+            </button>
+        </div>
+
+    </div>
+</div>
+<!-- Mobile Menu Panel (Ivory Dropdown Card - Seamlessly flowing from header) -->
+        <div id="mobile-menu" class="hidden absolute top-full mt-3 left-4 right-4 bg-[#fdfbf7] border-2 border-[#c9a227] rounded-[24px] flex flex-col items-center py-6 px-4 gap-4 shadow-[0_15px_35px_rgba(107,1,25,0.15)] z-40 origin-top transform scale-y-95 opacity-0">
+            <a class="font-label-lg text-label-lg text-primary font-bold border-b border-secondary/20 pb-1 w-full text-center uppercase tracking-wider" href="index.html">Home</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary font-bold w-full text-center uppercase tracking-wider" href="heritage.html">About Us</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary font-bold w-full text-center uppercase tracking-wider" href="menu.html">Menu</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary font-bold w-full text-center uppercase tracking-wider" href="gallery.html">Gallery</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary font-bold w-full text-center uppercase tracking-wider" href="branches.html">Branches</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary font-bold w-full text-center uppercase tracking-wider" href="testimonials.html">Reviews</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary font-bold w-full text-center uppercase tracking-wider" href="contact.html">Contact</a>
+            
+            <div class="flex flex-col gap-3 w-full pt-4 border-t border-[#c9a227]/20">
+                <a href="order.html" class="bg-primary text-white border border-[#c9a227] py-2.5 text-center font-label-lg text-label-md rounded-full hover:bg-[#c9a227] hover:text-primary transition-all duration-300 shadow-sm flex items-center justify-center gap-2">
+                    <span class="material-symbols-outlined text-sm text-secondary-fixed">shopping_bag</span>
+                    ORDER ONLINE
+                </a>
+                <button class="border border-primary text-primary py-2.5 text-center font-label-lg text-label-md rounded-full hover:bg-primary hover:text-white transition-all duration-300">
+                    Log In
+                </button>
+                <a href="booking.html" class="bg-[#ffe08e] text-primary border border-[#c9a227] py-2.5 text-center font-label-lg text-label-md rounded-full font-bold hover:bg-transparent transition-all duration-300 shadow-sm flex items-center justify-center gap-2">
+                    <span class="material-symbols-outlined text-sm text-primary">calendar_today</span>
+                    BOOK TABLE
+                </a>
+            </div>
+        </div>
+</nav>
+<main class="pt-40 pb-24 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<!-- FAQ Section -->
+<section class="mb-32">
+<div class="text-center mb-16">
+<h1 class="font-headline-lg text-headline-lg text-primary mb-4">Guest Enquiries</h1>
+<div class="w-24 h-1 bg-secondary mx-auto mb-6"></div>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Providing clarity to your curiosities. Explore our most frequently asked questions regarding our heritage dining experience.</p>
+</div>
+<div class="max-w-3xl mx-auto space-y-4">
+<!-- Accordion Item 1 -->
+<div class="accordion-item bg-white/50 backdrop-blur-sm border border-outline-variant/20 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<button class="w-full px-8 py-6 flex justify-between items-center text-left focus:outline-none" onclick="toggleAccordion(this)">
+<span class="font-headline-sm text-headline-sm text-tertiary">Pure Vegetarian?</span>
+<span class="material-symbols-outlined text-secondary transition-transform duration-300 chevron">expand_more</span>
+</button>
+<div class="accordion-content px-8">
+<p class="pb-6 text-on-surface-variant font-body-md text-body-md leading-relaxed border-t border-outline-variant/10 pt-4">
+                            Yes, The Gulab Ganj is a strictly vegetarian establishment. We celebrate the richness of traditional Rajasthani and North Indian cuisine using the finest seasonal produce and heirloom recipes.
+                        </p>
+</div>
+</div>
+<!-- Accordion Item 2 -->
+<div class="accordion-item bg-white/50 backdrop-blur-sm border border-outline-variant/20 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<button class="w-full px-8 py-6 flex justify-between items-center text-left focus:outline-none" onclick="toggleAccordion(this)">
+<span class="font-headline-sm text-headline-sm text-tertiary">Delivery Available?</span>
+<span class="material-symbols-outlined text-secondary transition-transform duration-300 chevron">expand_more</span>
+</button>
+<div class="accordion-content px-8">
+<p class="pb-6 text-on-surface-variant font-body-md text-body-md leading-relaxed border-t border-outline-variant/10 pt-4">
+                            We offer premium home delivery services within a 10km radius of our branches. For special catering or long-distance requests, please contact our concierge via the WhatsApp quick action.
+                        </p>
+</div>
+</div>
+<!-- Accordion Item 3 -->
+<div class="accordion-item bg-white/50 backdrop-blur-sm border border-outline-variant/20 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<button class="w-full px-8 py-6 flex justify-between items-center text-left focus:outline-none" onclick="toggleAccordion(this)">
+<span class="font-headline-sm text-headline-sm text-tertiary">Branch Timings?</span>
+<span class="material-symbols-outlined text-secondary transition-transform duration-300 chevron">expand_more</span>
+</button>
+<div class="accordion-content px-8">
+<p class="pb-6 text-on-surface-variant font-body-md text-body-md leading-relaxed border-t border-outline-variant/10 pt-4">
+                            Our doors open for Lunch from 12:00 PM to 3:30 PM and for Dinner from 7:00 PM to 11:30 PM. We recommend booking in advance, especially during weekends and festive seasons.
+                        </p>
+</div>
+</div>
+<!-- Accordion Item 4 -->
+<div class="accordion-item bg-white/50 backdrop-blur-sm border border-outline-variant/20 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+<button class="w-full px-8 py-6 flex justify-between items-center text-left focus:outline-none" onclick="toggleAccordion(this)">
+<span class="font-headline-sm text-headline-sm text-tertiary">Dress Code?</span>
+<span class="material-symbols-outlined text-secondary transition-transform duration-300 chevron">expand_more</span>
+</button>
+<div class="accordion-content px-8">
+<p class="pb-6 text-on-surface-variant font-body-md text-body-md leading-relaxed border-t border-outline-variant/10 pt-4">
+                            To maintain the regal atmosphere of our palaces, we encourage Smart Casual or Traditional Indian attire. We kindly request guests to refrain from wearing beachwear or athletic flip-flops.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Legal Section -->
+<section class="border-t-2 border-outline-variant/20 pt-24">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Terms Card -->
+<div class="p-8 rounded-xl bg-surface-container-low border border-outline-variant/30 flex flex-col items-start hover:border-secondary transition-colors group">
+<span class="material-symbols-outlined text-primary mb-4 text-4xl" style="font-variation-settings: 'FILL' 1;">gavel</span>
+<h3 class="font-headline-sm text-headline-sm text-tertiary mb-3 group-hover:text-primary transition-colors">Terms of Service</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-3">These terms govern your use of our services and establishment. By visiting The Gulab Ganj, you agree to our policies regarding reservations, cancellations, and guest conduct within our heritage sites.</p>
+<a class="font-label-lg text-label-lg text-secondary flex items-center gap-2 group-hover:gap-4 transition-all" href="#">
+                        Read Terms <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<!-- Privacy Card -->
+<div class="p-8 rounded-xl bg-surface-container-low border border-outline-variant/30 flex flex-col items-start hover:border-secondary transition-colors group">
+<span class="material-symbols-outlined text-primary mb-4 text-4xl" style="font-variation-settings: 'FILL' 1;">policy</span>
+<h3 class="font-headline-sm text-headline-sm text-tertiary mb-3 group-hover:text-primary transition-colors">Privacy Policy</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-3">Your privacy is paramount. Learn how we handle your personal data, from booking information to digital browsing history, ensuring your details remain as secure as a royal vault.</p>
+<a class="font-label-lg text-label-lg text-secondary flex items-center gap-2 group-hover:gap-4 transition-all" href="#">
+                        View Policy <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Detailed Legal Text Placeholder -->
+<div class="mt-20 bg-white/30 p-12 rounded-2xl border border-dashed border-outline-variant/50">
+<div class="max-w-4xl mx-auto prose prose-maroon">
+<h4 class="font-headline-sm text-headline-sm text-primary-container mb-8 text-center italic">A Note on Our Heritage Integrity</h4>
+<div class="space-y-6 text-on-surface-variant font-body-md leading-loose">
+<p>At The Gulab Ganj, we are committed to maintaining the highest standards of hospitality and legal transparency. The content provided on this digital platform is for informational purposes. All intellectual property, including recipes, photographic assets, and the "Gulab Ganj" brand identity, are protected under international copyright laws.</p>
+<p>We reserve the right to modify reservation policies based on local regulations or private events. Guests are encouraged to review these pages periodically for any updates to our operational protocols.</p>
+<div class="flex flex-wrap gap-12 mt-12 pt-8 antique-border">
+<div>
+<span class="font-label-md text-label-md block text-secondary uppercase tracking-widest mb-1">Last Updated</span>
+<span class="font-body-md text-body-md text-tertiary">October 24, 2023</span>
+</div>
+<div>
+<span class="font-label-md text-label-md block text-secondary uppercase tracking-widest mb-1">Entity</span>
+<span class="font-body-md text-body-md text-tertiary">Heritage Hospitality Group</span>
+</div>
+<div>
+<span class="font-label-md text-label-md block text-secondary uppercase tracking-widest mb-1">Inquiries</span>
+<span class="font-body-md text-body-md text-tertiary">legal@gulabganj.com</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- SideNavBar (Quick Actions) -->
+<aside class="fixed right-6 bottom-6 flex flex-col gap-4 z-40">
+<a class="bg-primary text-on-primary rounded-full p-4 shadow-lg shadow-primary/20 hover:scale-110 hover:shadow-xl transition-all active:scale-90 group flex items-center gap-2" href="https://wa.me/123456789" title="WhatsApp">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span class="hidden group-hover:block font-label-lg text-label-lg">WhatsApp</span>
+</a>
+<a class="bg-secondary text-on-secondary-fixed rounded-full p-4 shadow-lg shadow-primary/20 hover:scale-110 hover:shadow-xl transition-all active:scale-90 group flex items-center gap-2" href="#" title="Book Table">
+<span class="material-symbols-outlined" data-icon="event_upcoming">event_upcoming</span>
+<span class="hidden group-hover:block font-label-lg text-label-lg">Book Table</span>
+</a>
+</aside>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-primary-container w-full py-12 px-margin-desktop border-t-4 border-secondary-container">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-container-max mx-auto text-on-primary/80 font-body-md text-body-md">
+<div class="col-span-1 md:col-span-1">
+<div class="font-headline-sm text-headline-sm text-secondary-fixed mb-4">The Gulab Ganj</div>
+<p class="leading-relaxed">A legacy of flavors, a journey of heritage. Join us at our table for a taste of the royal era.</p>
+</div>
+<div>
+<h5 class="font-label-lg text-label-lg text-secondary-fixed mb-4 uppercase tracking-widest">Explore</h5>
+<ul class="space-y-2">
+<li><a class="hover:text-secondary-fixed transition-all" href="#">The Menu</a></li>
+<li><a class="hover:text-secondary-fixed transition-all" href="#">Our Story</a></li>
+<li><a class="hover:text-secondary-fixed transition-all" href="#">Locations</a></li>
+<li><a class="hover:text-secondary-fixed transition-all" href="#">Reservations</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-lg text-label-lg text-secondary-fixed mb-4 uppercase tracking-widest">Company</h5>
+<ul class="space-y-2">
+<li><a class="hover:text-secondary-fixed transition-all" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-secondary-fixed transition-all" href="#">Terms of Service</a></li>
+<li><a class="hover:text-secondary-fixed transition-all" href="#">Careers</a></li>
+<li><a class="hover:text-secondary-fixed transition-all" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-lg text-label-lg text-secondary-fixed mb-4 uppercase tracking-widest">Connect</h5>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-secondary-fixed/30 flex items-center justify-center hover:bg-secondary-fixed hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-secondary-fixed/30 flex items-center justify-center hover:bg-secondary-fixed hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-secondary-fixed/30 flex items-center justify-center hover:bg-secondary-fixed hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">location_on</span>
+</a>
+</div>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-white/10 text-center max-w-container-max mx-auto">
+<p class="font-label-md text-label-md text-secondary-fixed/60">© 2024 The Gulab Ganj. All Rights Reserved. Crafted with Heritage.</p>
+</div>
+</footer>
+<script>
+        function toggleAccordion(button) {
+            const item = button.parentElement;
+            const isActive = item.classList.contains('active');
+            
+            // Close all items
+            document.querySelectorAll('.accordion-item').forEach(el => {
+                el.classList.remove('active');
+            });
+
+            // Open clicked item if it wasn't already active
+            if (!isActive) {
+                item.classList.add('active');
+            }
+        }
+    </script>
+</body></html>

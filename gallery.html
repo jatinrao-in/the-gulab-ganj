@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth overflow-x-hidden" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gallery | The Gulab Ganj</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .mandala-bg {
+            background-image: radial-gradient(circle at center, transparent 0%, transparent 100%), url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M50 0L55 35L90 35L60 55L70 90L50 70L30 90L40 55L10 35L45 35Z' fill='%238b1e2d' fill-opacity='0.03'/%3E%3C/svg%3E");
+            background-repeat: repeat;
+        }
+        .masonry-grid {
+            columns: 1;
+        }
+        @media (min-width: 768px) { .masonry-grid { columns: 2; } }
+        @media (min-width: 1024px) { .masonry-grid { columns: 3; } }
+        
+        .gallery-item {
+            break-inside: avoid;
+            margin-bottom: 24px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-container": "#735a00",
+                      "primary-container": "#8b1e2d",
+                      "background": "#fcf9f8",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-tint": "#a93441",
+                      "surface-container": "#f0eded",
+                      "error": "#ba1a1a",
+                      "surface-dim": "#dcd9d9",
+                      "on-error": "#ffffff",
+                      "on-error-container": "#93000a",
+                      "primary-fixed": "#ffdada",
+                      "on-surface": "#1b1c1c",
+                      "inverse-surface": "#303030",
+                      "inverse-on-surface": "#f3f0f0",
+                      "surface-container-highest": "#e4e2e1",
+                      "on-primary-fixed": "#40000b",
+                      "error-container": "#ffdad6",
+                      "primary-fixed-dim": "#ffb3b4",
+                      "on-primary-fixed-variant": "#881c2b",
+                      "on-primary-container": "#ff9da0",
+                      "on-tertiary-fixed": "#1d1b16",
+                      "outline-variant": "#debfbf",
+                      "tertiary-fixed-dim": "#cbc6bd",
+                      "surface-container-high": "#eae7e7",
+                      "on-background": "#1b1c1c",
+                      "on-tertiary-container": "#bdb8b0",
+                      "surface": "#fcf9f8",
+                      "secondary-fixed-dim": "#ecc246",
+                      "tertiary-fixed": "#e7e2d9",
+                      "secondary-fixed": "#ffe08e",
+                      "on-tertiary-fixed-variant": "#494640",
+                      "secondary-container": "#fed255",
+                      "surface-bright": "#fcf9f8",
+                      "secondary": "#755b00",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary-fixed": "#241a00",
+                      "on-secondary": "#ffffff",
+                      "tertiary-container": "#4c4942",
+                      "tertiary": "#35322d",
+                      "on-primary": "#ffffff",
+                      "on-surface-variant": "#574142",
+                      "on-secondary-fixed-variant": "#584400",
+                      "surface-variant": "#e4e2e1",
+                      "inverse-primary": "#ffb3b4",
+                      "surface-container-low": "#f6f3f2",
+                      "outline": "#8b7171",
+                      "primary": "#6b0119"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-desktop": "64px",
+                      "gutter": "24px",
+                      "container-max": "1280px",
+                      "margin-mobile": "20px",
+                      "unit": "8px"
+              },
+              "fontFamily": {
+                      "body-lg": ["Poppins"],
+                      "label-lg": ["Poppins"],
+                      "label-md": ["Poppins"],
+                      "headline-md": ["Cinzel"],
+                      "body-md": ["Poppins"],
+                      "display-lg": ["Cinzel"],
+                      "headline-lg-mobile": ["Cinzel"],
+                      "headline-sm": ["Cinzel"],
+                      "headline-lg": ["Cinzel"]
+              },
+              "fontSize": {
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                      "label-md": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "0.02em", "fontWeight": "700"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+<style> html { scroll-padding-top: 150px; } </style>
+</head>
+<body class="bg-background mandala-bg text-on-background selection:bg-secondary-container selection:text-on-secondary-container min-h-screen">
+<div id="main-header" class="fixed top-0 left-0 w-full z-50 transition-transform duration-500 ease-in-out">
+<!-- Top Contact Bar -->
+<div class="hidden lg:flex w-full h-12 bg-primary border-b border-outline-variant/20 items-center justify-between px-4 md:px-margin-desktop text-white text-[11px] font-body-md shadow-sm">
+    <div class="flex items-center gap-6">
+        <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-secondary-fixed text-lg" style="font-variation-settings: 'FILL' 1;">location_on</span>
+            <div>
+                <span class="font-bold text-secondary-fixed block leading-tight">NH-8 Branch</span>
+                <span class="text-white/70 block text-[9px] leading-tight">Hans Resort, 91 Milestone, NH-8, Kasola Chowk, Rewari</span>
+            </div>
+        </div>
+        <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-secondary-fixed text-lg" style="font-variation-settings: 'FILL' 1;">location_on</span>
+            <div>
+                <span class="font-bold text-secondary-fixed block leading-tight">City Branch</span>
+                <span class="text-white/70 block text-[9px] leading-tight">Circular Rd, Near Gurudwara, Railway Road, Rewari</span>
+            </div>
+        </div>
+    </div>
+    <div class="flex items-center gap-6">
+        <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-secondary-fixed text-lg" style="font-variation-settings: 'FILL' 1;">schedule</span>
+            <div>
+                <span class="font-bold text-secondary-fixed block leading-tight">08:00 AM - 11:00 PM</span>
+                <span class="text-white/70 block text-[9px] leading-tight">Open Every Day</span>
+            </div>
+        </div>
+        <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-secondary-fixed text-lg" style="font-variation-settings: 'FILL' 1;">call</span>
+            <div>
+                <span class="font-bold text-secondary-fixed block leading-tight">+91 94666 88508</span>
+                <span class="text-white/70 block text-[9px] leading-tight">Call for Reservation</span>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Top Navigation Bar -->
+<nav class="relative w-full px-4 md:px-margin-desktop py-2 lg:py-3 transition-all duration-300">
+<div class="max-w-container-max mx-auto relative flex items-center justify-between">
+    <!-- Curved Ivory Band -->
+    <div class="w-full bg-[#fdfbf7] text-[#6b0119] rounded-[40px] border-2 border-[#c9a227] px-6 md:px-10 py-3 shadow-[0_10px_35px_rgba(0,0,0,0.15)] flex justify-between items-center relative h-[65px] md:h-[75px]">
+        
+        <!-- Left Nav Links -->
+        <div class="hidden lg:flex items-center gap-6 xl:gap-8">
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary whitespace-nowrap hover:text-secondary font-bold transition-all uppercase tracking-wider" href="index.html">Home</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary whitespace-nowrap hover:text-secondary font-bold transition-all uppercase tracking-wider" href="heritage.html">About Us</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary whitespace-nowrap hover:text-secondary font-bold transition-all uppercase tracking-wider" href="menu.html">Menu</a>
+            <a class="font-label-lg text-label-lg text-primary border-b-2 border-secondary pb-1 whitespace-nowrap hover:text-secondary font-bold transition-all uppercase tracking-wider" href="gallery.html">Gallery</a>
+        </div>
+        
+        <!-- Center Floating Logo (Transparent & Large Breaking Logo - Desktop Only) -->
+        <div class="absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 z-30 hidden lg:block">
+            <a href="index.html" class="block">
+                <img alt="Gulab Ganj Logo" class="w-20 h-20 md:w-24 md:h-24 object-contain mx-auto filter drop-shadow-[0_4px_12px_rgba(201,162,39,0.5)]" src="logo.png"/>
+            </a>
+        </div>
+
+        <!-- Placeholder for center shield space on larger screens -->
+        <div class="w-24 md:w-36 lg:block hidden"></div>
+        
+        <!-- Right Nav Links -->
+        <div class="hidden lg:flex items-center gap-6 xl:gap-8">
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary whitespace-nowrap hover:text-secondary font-bold transition-all uppercase tracking-wider" href="branches.html">Branches</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary whitespace-nowrap hover:text-secondary font-bold transition-all uppercase tracking-wider" href="testimonials.html">Reviews</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary whitespace-nowrap hover:text-secondary font-bold transition-all uppercase tracking-wider" href="contact.html">Contact</a>
+            
+            <!-- Elegant Order Online Button -->
+            <a href="order.html" class="bg-primary text-white border border-[#c9a227] px-4 py-2 font-label-lg text-label-md rounded-full hover:bg-transparent hover:text-primary hover:border-primary transition-all duration-300 whitespace-nowrap flex items-center justify-center gap-2 h-9 shadow-sm">
+                <span class="material-symbols-outlined text-sm text-secondary-fixed">shopping_bag</span>
+                ORDER ONLINE
+            </a>
+        </div>
+
+        <!-- Mobile Brand Logo & Menu Trigger (Text Removed, Logo Left) -->
+        <div class="flex justify-between items-center w-full lg:hidden relative z-40">
+            <a href="index.html" class="block">
+                <img alt="Gulab Ganj Logo" class="w-12 h-12 object-contain filter drop-shadow-[0_2px_6px_rgba(201,162,39,0.4)]" src="logo.png"/>
+            </a>
+            <button id="mobile-menu-trigger" class="text-primary focus:outline-none p-2 transition-transform duration-300 active:scale-95" aria-label="Toggle Menu">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+            </button>
+        </div>
+
+    </div>
+</div>
+<!-- Mobile Menu Panel (Ivory Dropdown Card - Seamlessly flowing from header) -->
+        <div id="mobile-menu" class="hidden absolute top-full mt-3 left-4 right-4 bg-[#fdfbf7] border-2 border-[#c9a227] rounded-[24px] flex flex-col items-center py-6 px-4 gap-4 shadow-[0_15px_35px_rgba(107,1,25,0.15)] z-40 origin-top transform scale-y-95 opacity-0">
+            <a class="font-label-lg text-label-lg text-primary font-bold border-b border-secondary/20 pb-1 w-full text-center uppercase tracking-wider" href="index.html">Home</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary font-bold w-full text-center uppercase tracking-wider" href="heritage.html">About Us</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary font-bold w-full text-center uppercase tracking-wider" href="menu.html">Menu</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary font-bold w-full text-center uppercase tracking-wider" href="gallery.html">Gallery</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary font-bold w-full text-center uppercase tracking-wider" href="branches.html">Branches</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary font-bold w-full text-center uppercase tracking-wider" href="testimonials.html">Reviews</a>
+            <a class="font-label-lg text-label-lg text-primary/80 hover:text-secondary font-bold w-full text-center uppercase tracking-wider" href="contact.html">Contact</a>
+            
+            <div class="flex flex-col gap-3 w-full pt-4 border-t border-[#c9a227]/20">
+                <a href="order.html" class="bg-primary text-white border border-[#c9a227] py-2.5 text-center font-label-lg text-label-md rounded-full hover:bg-[#c9a227] hover:text-primary transition-all duration-300 shadow-sm flex items-center justify-center gap-2">
+                    <span class="material-symbols-outlined text-sm text-secondary-fixed">shopping_bag</span>
+                    ORDER ONLINE
+                </a>
+                <button class="border border-primary text-primary py-2.5 text-center font-label-lg text-label-md rounded-full hover:bg-primary hover:text-white transition-all duration-300">
+                    Log In
+                </button>
+                <a href="booking.html" class="bg-[#ffe08e] text-primary border border-[#c9a227] py-2.5 text-center font-label-lg text-label-md rounded-full font-bold hover:bg-transparent transition-all duration-300 shadow-sm flex items-center justify-center gap-2">
+                    <span class="material-symbols-outlined text-sm text-primary">calendar_today</span>
+                    BOOK TABLE
+                </a>
+            </div>
+        </div>
+</nav>
+<!-- Main Content Area -->
+<main class="pt-40 pb-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<!-- Header Section -->
+<header class="text-center mb-16">
+<span class="font-label-lg text-label-lg text-secondary uppercase tracking-[0.3em] mb-4 block">Visual Journey</span>
+<h1 class="font-display-lg text-display-lg text-primary mb-6">Our Heritage Gallery</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                Explore the tapestry of flavors, the grandeur of our architecture, and the warmth of shared moments at The Gulab Ganj.
+            </p>
+</header>
+<!-- Category Filter -->
+<div class="flex flex-wrap justify-center gap-4 mb-12">
+<button class="px-8 py-2 border-b-2 border-primary text-primary font-bold font-label-lg text-label-lg transition-all" onclick="filterGallery('all')">All</button>
+<button class="px-8 py-2 border-b-2 border-transparent text-on-surface-variant hover:text-secondary font-medium font-label-lg text-label-lg transition-all" onclick="filterGallery('Interior')">Interior</button>
+<button class="px-8 py-2 border-b-2 border-transparent text-on-surface-variant hover:text-secondary font-medium font-label-lg text-label-lg transition-all" onclick="filterGallery('Food')">Food</button>
+<button class="px-8 py-2 border-b-2 border-transparent text-on-surface-variant hover:text-secondary font-medium font-label-lg text-label-lg transition-all" onclick="filterGallery('Family Dining')">Family Dining</button>
+<button class="px-8 py-2 border-b-2 border-transparent text-on-surface-variant hover:text-secondary font-medium font-label-lg text-label-lg transition-all" onclick="filterGallery('Events')">Events</button>
+<button class="px-8 py-2 border-b-2 border-transparent text-on-surface-variant hover:text-secondary font-medium font-label-lg text-label-lg transition-all" onclick="filterGallery('Branch Photos')">Branches</button>
+</div>
+<!-- Masonry Gallery -->
+<div class="masonry-grid gap-gutter">
+<!-- Item 1 -->
+<div class="gallery-item group relative cursor-pointer overflow-hidden border border-outline-variant/20 shadow-[0_10px_40px_-15px_rgba(139,30,45,0.08)] bg-surface" onclick="openLightbox('image-1', 'Palatial Grandeur', 'The main dining hall featuring 18th-century Rajasthani architecture.')">
+<img alt="Interior" class="w-full h-auto transition-transform duration-700 group-hover:scale-105" data-alt="A grand restaurant interior captured in warm, high-end editorial lighting. The space features traditional Rajasthani arches and intricate gold-inlaid motifs on white marble walls. Deep maroon velvet chairs surround dark mahogany tables, illuminated by a massive crystal chandelier hanging from a vaulted ceiling. The mood is one of royal, prestigious hospitality with a sophisticated cream and gold palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDieoyAhPXZr7vHPV5vdoZPR636HrMlAifkfCa1zLdwC4ntxhQ2DzHFGpTPthc_SXrlp-SPdNEh_69frewxS3UmQAODXuj44sl3ShNp689wIGzKSzPmBxCSIrUh6adrvYJ9k-hHmxubFUtsaCBhOzJEXOgP6guViQu8ptpFH2QS_sFmHzbpEbOWGy-QCQ9E8Nm069E65XSk7KEJ-9rD8-kLBZSdojnQ_3r3CpnnrsF25zcFu4ykdS32DpICWjmNioqbWiHSSIIfRGI"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
+<div class="w-16 h-16 border border-secondary flex items-center justify-center rounded-full bg-surface/10 backdrop-blur-sm">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">zoom_in</span>
+</div>
+</div>
+<div class="p-4">
+<p class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-1">Interior</p>
+<h3 class="font-headline-sm text-headline-sm text-primary">Palatial Grandeur</h3>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="gallery-item group relative cursor-pointer overflow-hidden border border-outline-variant/20 shadow-[0_10px_40px_-15px_rgba(139,30,45,0.08)] bg-surface" onclick="openLightbox('image-2', 'Saffron Infused Biryani', 'Our signature aromatic long-grain basmati with slow-cooked meats.')">
+<img alt="Food" class="w-full h-auto transition-transform duration-700 group-hover:scale-105" data-alt="A close-up, high-contrast culinary photograph of a steaming pot of traditional Indian Biryani. The rice grains are perfectly separated and stained with bright orange saffron. Garnishes of golden fried onions, fresh green mint leaves, and delicate red rose petals add vibrant color. The dish is served in a traditional hand-hammered copper handi against a soft ivory textured background, creating a sense of luxury and sensory richness." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCys24c7Zh0EDfsA0NuEglvUDTUlerFmFytZYCP__V_OkoMQh7P3bsz-_YI249EpDOfnJwlyMhJO34oq2IuOMR2idwoUQ61rXPyjQ2yDZv37Elm6lDR6RcW-CbqI0Dxvd5KuIpHXL5t83FmYNHeVW4CzEeMr2Ig6HIqM9Yy7OirWuolH38xXyAxPHxzlmK0pK9yT92Ns0XbvWZG9UgKuXHxllDLBDiQvp_oM8jla62ned93R23W5YJGpyltmNF4avClYccE6VLs9a8"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
+<div class="w-16 h-16 border border-secondary flex items-center justify-center rounded-full bg-surface/10 backdrop-blur-sm">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+</div>
+</div>
+<div class="p-4">
+<p class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-1">Food</p>
+<h3 class="font-headline-sm text-headline-sm text-primary">Saffron Infused Biryani</h3>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="gallery-item group relative cursor-pointer overflow-hidden border border-outline-variant/20 shadow-[0_10px_40px_-15px_rgba(139,30,45,0.08)] bg-surface" onclick="openLightbox('image-3', 'The Royal Courtyard', 'Alfresco dining experience amidst dancing fountains.')">
+<img alt="Branch Photos" class="w-full h-auto transition-transform duration-700 group-hover:scale-105" data-alt="A breathtaking outdoor evening scene of a heritage restaurant courtyard. Symmetrical stone pathways lead through lush gardens toward a central white marble fountain illuminated with soft amber lights. The surrounding architecture features lit-up Jharokha windows. Tables are set with fine ivory linens and maroon napkins, creating a timeless, serene atmosphere under a clear starlit sky." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEfrajFITBndwYJeFfKkZ7kbWtauOcXa9ZVBHm4srwgboAcfvOJCFJJlfCnB3Hx47kTPJfMjPrPP5rECEa-aBUqd5TDRr_r8a48fapB9gSlSCoVUMwoHUP8uzqoL2VKAKrQ11vQUKoQZJ5ilkPi_9JYbbnOqugZoI3Kibtn9nuOtg0FgvyzxNCGenAqfM4kANwGU_wRSOYgVLvtue3fZKc-BON4Fyh5Rg8S4af7w4wAsJ8uzc47u4Rox2Vjfihg7VzacBk4cQ4pSo"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
+<div class="w-16 h-16 border border-secondary flex items-center justify-center rounded-full bg-surface/10 backdrop-blur-sm">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+<div class="p-4">
+<p class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-1">Branch Photos</p>
+<h3 class="font-headline-sm text-headline-sm text-primary">The Royal Courtyard</h3>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="gallery-item group relative cursor-pointer overflow-hidden border border-outline-variant/20 shadow-[0_10px_40px_-15px_rgba(139,30,45,0.08)] bg-surface" onclick="openLightbox('image-4', 'Heritage Cocktails', 'Artisanal drinks inspired by Indian botanicals.')">
+<img alt="Food" class="w-full h-auto transition-transform duration-700 group-hover:scale-105" data-alt="An artistic beverage shot featuring a crystal cocktail glass filled with a deep ruby red botanical drink. The glass sits on a reflective gold tray alongside dried hibiscus flowers and a stick of cinnamon. Soft focus background shows a dimly lit bar with antique brass fixtures. The lighting is moody and intimate, emphasizing the rich textures and premium presentation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmsvcWtDDntQMqJSx3SJvmdF7HeXDKzQK7ZNkJmBnYXfYD7I1qTwIOx6rDo3wjHzKm7LYsmXEcor8irJSIPLfllxGyHDDpUn5jO4bM5H_Doyt7jDJj3bd3O1KRjgHzWbsWfB-IA3XHWZgF4TCNtbbV27hUTNzVuTiYYFo5foHNdzolQ9AMgBDclyIucaxRYrIPiW9e9g43jVZR8kUtuXBDruqllPfx9YCR50of0S57pwtcFToi15GW0fD_DhxgAHPmiDbVAqgJ7so"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
+<div class="w-16 h-16 border border-secondary flex items-center justify-center rounded-full bg-surface/10 backdrop-blur-sm">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">local_bar</span>
+</div>
+</div>
+<div class="p-4">
+<p class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-1">Food</p>
+<h3 class="font-headline-sm text-headline-sm text-primary">Heritage Cocktails</h3>
+</div>
+</div>
+<!-- Item 5 -->
+<div class="gallery-item group relative cursor-pointer overflow-hidden border border-outline-variant/20 shadow-[0_10px_40px_-15px_rgba(139,30,45,0.08)] bg-surface" onclick="openLightbox('image-5', 'Ghazal Nights', 'Enchanting live music performances every weekend.')">
+<img alt="Events" class="w-full h-auto transition-transform duration-700 group-hover:scale-105" data-alt="A festive, high-end event scene in a grand banquet hall. The room is decorated with thousands of suspended orange and yellow marigold flowers. Guests in elegant traditional attire are seen in soft focus, laughing and conversing. The lighting is warm and golden, creating a joyful yet prestigious atmosphere. The decor features elaborate mandala wall carvings and gold leaf accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCn7sVPOoFfsguiYXpmdo_BotW6iig1AwE-896yBWiaeib7gCOGJXHf2ti9r5-hm8JDOyz6-8hdywpupJkbylL3dnahiEf1JsRJJWBuzcHayheoNJC-hWCYjs3jaW_nHIzHfu-rbjTXW91u7ZGF24JeABcVzdDU7F9Q2epCayDIo4dl7TSB8V33SHsHSO8838TLStKVBBy-TxO6484q9UZY3RA1HuAhoNlEaP2eaNHrS7qPN_4GoFkR9nYZTTH1LDWbWTCmCGu2d4k"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
+<div class="w-16 h-16 border border-secondary flex items-center justify-center rounded-full bg-surface/10 backdrop-blur-sm">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">celebration</span>
+</div>
+</div>
+<div class="p-4">
+<p class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-1">Events</p>
+<h3 class="font-headline-sm text-headline-sm text-primary">Ghazal Nights</h3>
+</div>
+</div>
+<!-- Item 6 -->
+<div class="gallery-item group relative cursor-pointer overflow-hidden border border-outline-variant/20 shadow-[0_10px_40px_-15px_rgba(139,30,45,0.08)] bg-surface" onclick="openLightbox('image-6', 'Generational Feasts', 'Creating memories with loved ones over traditional platters.')">
+<img alt="Family Dining" class="w-full h-auto transition-transform duration-700 group-hover:scale-105" data-alt="A heartwarming scene of a large Indian family seated around a long, opulent dining table filled with a royal feast. Soft, ambient morning light streams through ornate windows. The table is laden with silver platters, copper bowls, and floral centerpieces. Everyone is dressed in premium traditional fabrics, and the overall mood is serene, wealthy, and deeply rooted in tradition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCK5Md_GwxR0ZM5pHi5CLdn4spVvnvnBpuPQdwADLPYRBbhQ9Ds7XYkbI2j9I4JHFioSxmmKO5VSt24sBQ8u6Am0_-kqqAWuxUhee4YR2JbsI8Igp-llW9756FSUScaOSTUgbm7bboA3lISkSeJf-oLCJgKDp-abgspu06zSM7jtxTRTlZFl7kAqcFnyAy_uwP5wDnSHdPoFslJ6lYWJgJdm3hencjNr07GuiPBuVy2NChNdBbuvL3eXaiXGdTbHfa2xIn1YsM1vDo"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
+<div class="w-16 h-16 border border-secondary flex items-center justify-center rounded-full bg-surface/10 backdrop-blur-sm">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">groups</span>
+</div>
+</div>
+<div class="p-4">
+<p class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-1">Family Dining</p>
+<h3 class="font-headline-sm text-headline-sm text-primary">Generational Feasts</h3>
+</div>
+</div>
+</div>
+<!-- Pagination/Load More -->
+<div class="mt-20 text-center">
+<button class="group inline-flex items-center gap-4 px-10 py-4 border border-secondary text-secondary hover:bg-secondary hover:text-on-secondary transition-all duration-300">
+<span class="font-label-lg text-label-lg">View More Masterpieces</span>
+<span class="material-symbols-outlined transition-transform group-hover:translate-y-1">expand_more</span>
+</button>
+</div>
+</main>
+<!-- Lightbox Modal -->
+<div class="fixed inset-0 z-[100] hidden flex items-center justify-center bg-primary/95 backdrop-blur-xl p-8 opacity-0 transition-opacity duration-500" id="lightbox">
+<button class="absolute top-8 right-8 text-on-primary hover:text-secondary-fixed transition-colors" onclick="closeLightbox()">
+<span class="material-symbols-outlined text-4xl">close</span>
+</button>
+<div class="max-w-5xl w-full flex flex-col md:flex-row gap-12 items-center">
+<div class="w-full md:w-2/3 shadow-2xl">
+<img alt="Full view" class="w-full h-auto object-cover border border-secondary/30" id="lightbox-img" src=""/>
+</div>
+<div class="w-full md:w-1/3 text-on-primary">
+<p class="font-label-lg text-label-lg text-secondary-fixed uppercase tracking-widest mb-4" id="lightbox-cat"></p>
+<h2 class="font-headline-lg text-headline-lg mb-6" id="lightbox-title"></h2>
+<p class="font-body-lg text-body-lg text-on-primary/80 mb-12" id="lightbox-desc"></p>
+<div class="flex gap-4">
+<button class="px-6 py-3 border border-secondary-fixed text-secondary-fixed hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-all">
+                        Enquire About Event
+                    </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Actions (SideNav from JSON) -->
+<aside class="fixed right-6 bottom-6 flex flex-col gap-4 z-40">
+<a class="bg-primary text-on-primary rounded-full p-4 shadow-lg shadow-primary/20 hover:scale-110 hover:shadow-xl transition-all active:scale-90 flex items-center justify-center" href="https://wa.me/1234567890" target="_blank">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+</a>
+<a class="bg-secondary text-on-secondary-fixed rounded-full p-4 shadow-lg shadow-primary/20 hover:scale-110 hover:shadow-xl transition-all active:scale-90 flex items-center justify-center" href="#">
+<span class="material-symbols-outlined" data-icon="event_upcoming">event_upcoming</span>
+</a>
+</aside>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-primary-container border-t-4 border-secondary-container w-full py-12 px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1">
+<h2 class="font-headline-sm text-headline-sm text-secondary-fixed mb-6">The Gulab Ganj</h2>
+<p class="font-body-md text-body-md text-on-primary/80">Reviving the royal flavors of India in an atmosphere of timeless elegance.</p>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-primary mb-4">Discover</h4>
+<ul class="space-y-2">
+<li><a class="text-on-primary/80 hover:text-secondary-fixed transition-all font-label-md text-label-md" href="#">Heritage Story</a></li>
+<li><a class="text-on-primary/80 hover:text-secondary-fixed transition-all font-label-md text-label-md" href="#">Signature Recipes</a></li>
+<li><a class="text-on-primary/80 hover:text-secondary-fixed transition-all font-label-md text-label-md" href="#">Private Events</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-primary mb-4">Contact</h4>
+<ul class="space-y-2">
+<li class="text-on-primary/80 font-label-md text-label-md">12 Royal Palace Road, Jaipur</li>
+<li class="text-on-primary/80 font-label-md text-label-md">+91 987 654 3210</li>
+<li class="text-on-primary/80 font-label-md text-label-md">hospitality@gulabganj.com</li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-primary mb-4">Legal</h4>
+<ul class="space-y-2">
+<li><a class="text-on-primary/80 hover:text-secondary-fixed transition-all font-label-md text-label-md" href="#">Privacy Policy</a></li>
+<li><a class="text-on-primary/80 hover:text-secondary-fixed transition-all font-label-md text-label-md" href="#">Terms of Service</a></li>
+<li><a class="text-on-primary/80 hover:text-secondary-fixed transition-all font-label-md text-label-md" href="#">Careers</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-container-max mx-auto mt-12 pt-8 border-t border-on-primary/10 text-center">
+<p class="font-label-md text-label-md text-on-primary/60">© 2024 The Gulab Ganj. All Rights Reserved. Crafted with Heritage.</p>
+</div>
+</footer>
+<script>
+        function openLightbox(imgSrcId, title, desc) {
+            const modal = document.getElementById('lightbox');
+            const img = document.getElementById('lightbox-img');
+            const cat = document.getElementById('lightbox-cat');
+            const titleEl = document.getElementById('lightbox-title');
+            const descEl = document.getElementById('lightbox-desc');
+            
+            // In a real app, you'd find the image source by ID
+            // For demo purposes, we'll use a specific placeholder
+            const clickedImg = event.currentTarget.querySelector('img');
+            const clickedCat = event.currentTarget.querySelector('.text-secondary').innerText;
+            
+            img.src = clickedImg.src;
+            cat.innerText = clickedCat;
+            titleEl.innerText = title;
+            descEl.innerText = desc;
+            
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            setTimeout(() => {
+                modal.classList.add('opacity-100');
+            }, 10);
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            const modal = document.getElementById('lightbox');
+            modal.classList.remove('opacity-100');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }, 500);
+            document.body.style.overflow = '';
+        }
+
+        function filterGallery(category) {
+            const items = document.querySelectorAll('.gallery-item');
+            const buttons = document.querySelectorAll('.px-8.py-2');
+            
+            // Update buttons
+            buttons.forEach(btn => {
+                btn.classList.remove('border-primary', 'text-primary', 'font-bold');
+                btn.classList.add('border-transparent', 'text-on-surface-variant', 'font-medium');
+                if (btn.innerText.toLowerCase() === category.toLowerCase() || (category === 'all' && btn.innerText.toLowerCase() === 'all') || (category === 'Branch Photos' && btn.innerText.toLowerCase() === 'branches')) {
+                    btn.classList.remove('border-transparent', 'text-on-surface-variant', 'font-medium');
+                    btn.classList.add('border-primary', 'text-primary', 'font-bold');
+                }
+            });
+
+            // Filter items with a simple fade
+            items.forEach(item => {
+                const itemCat = item.querySelector('.text-secondary').innerText;
+                const matches = category === 'all' || itemCat.toLowerCase() === category.toLowerCase() || (category === 'Branch Photos' && itemCat === 'Branch Photos');
+                
+                if (matches) {
+                    item.style.display = 'block';
+                    setTimeout(() => { item.style.opacity = '1'; item.style.transform = 'scale(1)'; }, 50);
+                } else {
+                    item.style.opacity = '0';
+                    item.style.transform = 'scale(0.95)';
+                    setTimeout(() => { item.style.display = 'none'; }, 300);
+                }
+            });
+        }
+
+        // Close lightbox on Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeLightbox();
+        });
+
+        // Sticky Navbar reveal on scroll
+        let lastScroll = 0;
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll <= 0) {
+                nav.classList.remove('shadow-md');
+                return;
+            }
+            
+            if (currentScroll > lastScroll) {
+                nav.classList.add('-translate-y-full');
+            } else {
+                nav.classList.remove('-translate-y-full');
+                nav.classList.add('shadow-md');
+            }
+            lastScroll = currentScroll;
+        });
+    </script>
+</body></html>
